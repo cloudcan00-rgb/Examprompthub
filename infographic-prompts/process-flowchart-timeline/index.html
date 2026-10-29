@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Step-by-Step Process Flowchart & Historical Timeline Prompt (NotebookLM)</title>
+  <meta name="description" content="Convert dense SOPs, historical eras, or biological pathways into a clean chronological timeline and decision flowchart infographic in NotebookLM.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://notepromptpin.com/infographic-prompts/process-flowchart-timeline/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Step-by-Step Process Flowchart & Historical Timeline Prompt (NotebookLM)">
+  <meta property="og:description" content="Convert dense SOPs, historical eras, or biological pathways into a clean chronological timeline and decision flowchart infographic in NotebookLM.">
+  <meta property="og:url" content="https://notepromptpin.com/infographic-prompts/process-flowchart-timeline/">
+  <meta property="og:image" content="https://notepromptpin.com/assets/images/process-flowchart-timeline.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is a Cause-and-Effect Timeline better than a normal list of dates?","acceptedAnswer":{"@type":"Answer","text":"Exams and real-world audits test *why* Event A caused Event B. Forcing a 'Causal Trigger -> Outcome' arrow between every node builds instant conceptual memory."}},{"@type":"Question","name":"Can I use this for medical treatment algorithms or coding workflows?","acceptedAnswer":{"@type":"Answer","text":"Yes. Change the Topic input to 'ACLS Cardiac Arrest Protocol' or 'OAuth 2.0 Authentication Handshake' to generate a branching technical flowchart."}},{"@type":"Question","name":"What if my PDF has 50+ dates?","acceptedAnswer":{"@type":"Answer","text":"Add a constraint in the Focus box saying 'Top 10 Major Inflection Points Only' so the visual infographic stays clean and readable."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">NotePromptPin<span>.</span></a>
+    <nav class="nav-links"><a href="/exam-prompts/">Exam & Study Systems</a><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a><a href="/infographic-prompts/">Infographic & Mind Maps</a><a href="/audio-video-prompts/">Audio & Video Overviews</a><a href="/research-prompts/">Deep Research & Work</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/infographic-prompts/">Infographic & Mind Maps</a> &rsaquo; Step-by-Step Process Flowchart & Historical Timeline Prompt (NotebookLM)</div>
+    <h1>Step-by-Step Process Flowchart & Historical Timeline Prompt (NotebookLM)</h1>
+    <p class="lead">Convert dense SOPs, historical eras, or biological pathways into a clean chronological timeline and decision flowchart infographic in NotebookLM.</p>
+  </section>
+
+  <section class="customizer">
+    <strong>⚡ Live Prompt Customizer (Updates Variables Below Automatically)</strong>
+    <div class="customizer-grid">
+      <div>
+        <label>1. Your Topic / Chapter</label>
+        <input type="text" id="varTopic" value="Modern Indian History: 1905 Partition of Bengal to 1947 Independence" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>2. Target Audience / Exam Level</label>
+        <input type="text" id="varLevel" value="Competitive Exam Candidates & Project Managers" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>3. Specific Output Focus</label>
+        <input type="text" id="varFocus" value="Chronological Cause-and-Effect Arrows, Key Dates/Actors, and Branching Turning Points" oninput="updatePromptVariables()">
+      </div>
+    </div>
+  </section>
+
+  <textarea id="rawPromptTemplate" style="display:none">Design a clean, high-precision Chronological Timeline & Cause-and-Effect Flowchart Infographic mapping [TOPIC] for [LEVEL], focusing on [FOCUS].
+
+Follow these 4 Structural Layout Rules:
+
+1. S-CURVE SEQUENTIAL SPINE:
+Lay out the progression along a continuous S-curve or vertical spine with numbered milestone nodes (Node 1 -> Node 2 -> Node 3) so the eye follows the exact sequence without confusion.
+
+2. 3-PART NODE ANATOMY:
+Every milestone node must display:
+- [Header Badge]: Exact Date, Stage Number, or Phase Name.
+- [Core Event / Action]: 10-word factual summary of what happened.
+- [Causal Trigger -> Outcome]: Explain *why* this step triggered the next node.
+
+3. DECISION DIAMONDS & BRANCHING PATHS:
+Wherever the source document describes a conditional split, policy failure, or alternative pathway, draw a distinct YES/NO or CAUSE/EFFECT fork.
+
+4. COLOR-CODED THEMATIC LEGEND:
+Color-code nodes by category (e.g., Blue = Legislative/Policy, Amber = Conflict/Bottleneck, Green = Resolution/Output).</textarea>
+
+  <section class="prompt-box">
+    <div class="prompt-header">
+      <span class="tag">1-Click Steering Prompt</span>
+      <button id="copyBtn" class="copy-btn" onclick="copySteeringPrompt()">Copy Steering Prompt</button>
+    </div>
+    <pre id="promptDisplay" class="prompt-content"></pre>
+  </section>
+
+  <section class="preview-img-box">
+    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:10px;">📸 Visual Output Preview (Save your 1200x675px screenshot as <code>/assets/images/process-flowchart-timeline.webp</code>)</p>
+    <img src="/assets/images/process-flowchart-timeline.webp" alt="Step-by-Step Process Flowchart & Historical Timeline Prompt (NotebookLM) Output Preview" width="1200" height="675" loading="eager" onerror="this.style.display='none'">
+  </section>
+
+  <h2 style="margin-top:32px;">Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>Studio -> Infographic / Visual Summary</td></tr>
+    <tr><th>Best Source Files</th><td>History chapters, clinical protocols, engineering SOPs, or regulatory workflows</td></tr>
+    <tr><th>Compatible Tools</th><td>Google NotebookLM (Gemini Notebook), Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2>Sample Output Preview (Information Gain Benchmark)</h2>
+  <div class="sample-output">[Node 1: Oct 1905] Partition of Bengal (Curzon) -> Triggered Swadeshi & Boycott Movement
+   │ (Causal Link: Split between Moderates & Extremists over boycott scope)
+   ▼
+[Node 2: 1907 Surat Split] INC divides into two factions -> Weakened unified agitation
+   │ (Causal Link: Colonial Govt exploits division via carrot-and-stick policy)
+   ▼
+[Node 3: 1909 Morley-Minto Reforms] Introduces Separate Electorates -> Institutionalized communal electorate.</div>
+
+  <h2 style="margin:32px 0 16px;">Frequently Asked Questions</h2>
+  <div class="faq-item"><h3>How is a Cause-and-Effect Timeline better than a normal list of dates?</h3><p style="color:var(--muted)">Exams and real-world audits test *why* Event A caused Event B. Forcing a 'Causal Trigger -> Outcome' arrow between every node builds instant conceptual memory.</p></div><div class="faq-item"><h3>Can I use this for medical treatment algorithms or coding workflows?</h3><p style="color:var(--muted)">Yes. Change the Topic input to 'ACLS Cardiac Arrest Protocol' or 'OAuth 2.0 Authentication Handshake' to generate a branching technical flowchart.</p></div><div class="faq-item"><h3>What if my PDF has 50+ dates?</h3><p style="color:var(--muted)">Add a constraint in the Focus box saying 'Top 10 Major Inflection Points Only' so the visual infographic stays clean and readable.</p></div>
+
+  <h2 style="margin-top:40px;">Related Steering Prompts & Workflows</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM steering prompt for UPSC CSE Polity (Laxmikanth). Generate statement-based Prelims MCQs, Articles cheat sheets, and debate podcasts.</p>
+      </div>
+      <a href="/exam-prompts/upsc-polity-laxmikanth/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Extract every line-by-line NCERT Biology trap, scientist name, year, and diagram label for NEET UG using this copy-paste NotebookLM study prompt.</p>
+      </div>
+      <a href="/exam-prompts/neet-biology-ncert-recall/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/usmle-clinical-vignette/">USMLE Step 1 & 2 Clinical Vignette & Differential Diagnosis Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert medical lecture PDFs and pathology notes into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and audio rounds.</p>
+      </div>
+      <a href="/exam-prompts/usmle-clinical-vignette/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div>
+  </div>
+</main>
+
+<div id="copyToast" class="toast">
+  <strong>✓ Prompt Copied!</strong>
+  <p style="font-size:0.88rem; color:var(--muted); margin:6px 0 10px;">Want the next workflow in this series?</p>
+  <a href="/exam-prompts/upsc-polity-laxmikanth/" style="font-weight:700;">Try: UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini) &rarr;</a>
+</div>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 NotePromptPin — Fast Copy-Paste Steering Prompts & Workflows for Gemini Notebook (NotebookLM). Not affiliated with Google LLC.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

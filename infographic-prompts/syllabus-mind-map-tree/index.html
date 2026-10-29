@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Syllabus & Concept Hierarchy Mind Map Prompt (NotebookLM)</title>
+  <meta name="description" content="Generate a multi-level hierarchical concept tree and syllabus mind map from your textbooks and PDFs using NotebookLM's Mind Map & Chat Studio.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://notepromptpin.com/infographic-prompts/syllabus-mind-map-tree/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Complete Syllabus & Concept Hierarchy Mind Map Prompt (NotebookLM)">
+  <meta property="og:description" content="Generate a multi-level hierarchical concept tree and syllabus mind map from your textbooks and PDFs using NotebookLM's Mind Map & Chat Studio.">
+  <meta property="og:url" content="https://notepromptpin.com/infographic-prompts/syllabus-mind-map-tree/">
+  <meta property="og:image" content="https://notepromptpin.com/assets/images/syllabus-mind-map-tree.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does this complement NotebookLM's built-in Mind Map button?","acceptedAnswer":{"@type":"Answer","text":"NotebookLM's native Mind Map creates an interactive visual node tree, while running this prompt generates the prerequisite learning order and cross-branch connections that hierarchical trees miss."}},{"@type":"Question","name":"Can I export the text tree into Obsidian, Notion, or XMind?","acceptedAnswer":{"@type":"Answer","text":"Yes! The indented tree structure pastes directly into XMind, Mermaid.js, Notion toggles, or Obsidian canvas files."}},{"@type":"Question","name":"How many PDFs can I combine into one Mind Map?","acceptedAnswer":{"@type":"Answer","text":"You can select an entire semester's worth of lecture PDFs (10–30 files) to map how all chapters connect before finals."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">NotePromptPin<span>.</span></a>
+    <nav class="nav-links"><a href="/exam-prompts/">Exam & Study Systems</a><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a><a href="/infographic-prompts/">Infographic & Mind Maps</a><a href="/audio-video-prompts/">Audio & Video Overviews</a><a href="/research-prompts/">Deep Research & Work</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/infographic-prompts/">Infographic & Mind Maps</a> &rsaquo; Complete Syllabus & Concept Hierarchy Mind Map Prompt (NotebookLM)</div>
+    <h1>Complete Syllabus & Concept Hierarchy Mind Map Prompt (NotebookLM)</h1>
+    <p class="lead">Generate a multi-level hierarchical concept tree and syllabus mind map from your textbooks and PDFs using NotebookLM's Mind Map & Chat Studio.</p>
+  </section>
+
+  <section class="customizer">
+    <strong>⚡ Live Prompt Customizer (Updates Variables Below Automatically)</strong>
+    <div class="customizer-grid">
+      <div>
+        <label>1. Your Topic / Chapter</label>
+        <input type="text" id="varTopic" value="Complete Machine Learning & Deep Learning Taxonomy" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>2. Target Audience / Exam Level</label>
+        <input type="text" id="varLevel" value="Self-Taught Engineers & University Students" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>3. Specific Output Focus</label>
+        <input type="text" id="varFocus" value="4-Level Node Hierarchy, Cross-Branch Dependencies, and Prerequisites Order" oninput="updatePromptVariables()">
+      </div>
+    </div>
+  </section>
+
+  <textarea id="rawPromptTemplate" style="display:none">Construct a complete, 4-Level Hierarchical Knowledge Graph and Concept Mind Map for [TOPIC] tailored to [LEVEL], highlighting [FOCUS].
+
+Organize the entire uploaded knowledge base into this strict Tree Architecture:
+
+1. LEVEL 1 (The Root Trunk):
+Define the overarching domain and its core governing equation or objective.
+
+2. LEVEL 2 (Primary Pillars - 4 to 6 Major Branches):
+Divide the subject into mutually exclusive foundational pillars arranged in the exact prerequisite order a student should learn them.
+
+3. LEVEL 3 (Sub-Concepts & Mechanisms):
+Under each pillar, branch out into specific algorithms, sub-topics, or statutory provisions found in the source text.
+
+4. LEVEL 4 (Leaf Nodes - Real-World Application & Exam Hook):
+Attach a 1-line practical use case, formula, or diagnostic keyword to every terminal leaf node.
+
+5. CROSS-BRANCH CONNECTIONS:
+Explicitly list 5 hidden links where a sub-concept in Branch A directly influences or depends on a sub-concept in Branch C.</textarea>
+
+  <section class="prompt-box">
+    <div class="prompt-header">
+      <span class="tag">1-Click Steering Prompt</span>
+      <button id="copyBtn" class="copy-btn" onclick="copySteeringPrompt()">Copy Steering Prompt</button>
+    </div>
+    <pre id="promptDisplay" class="prompt-content"></pre>
+  </section>
+
+  <section class="preview-img-box">
+    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:10px;">📸 Visual Output Preview (Save your 1200x675px screenshot as <code>/assets/images/syllabus-mind-map-tree.webp</code>)</p>
+    <img src="/assets/images/syllabus-mind-map-tree.webp" alt="Complete Syllabus & Concept Hierarchy Mind Map Prompt (NotebookLM) Output Preview" width="1200" height="675" loading="eager" onerror="this.style.display='none'">
+  </section>
+
+  <h2 style="margin-top:32px;">Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>Studio -> Mind Map + NotebookLM Chat</td></tr>
+    <tr><th>Best Source Files</th><td>Full course syllabus PDF, multi-chapter textbook, or project documentation</td></tr>
+    <tr><th>Compatible Tools</th><td>Google NotebookLM (Gemini Notebook), Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2>Sample Output Preview (Information Gain Benchmark)</h2>
+  <div class="sample-output">ROOT: Machine Learning Paradigms
+├── 1. Supervised Learning (Labeled Target Y)
+│   ├── Regression -> Linear / Ridge (L2 prevents collinearity)
+│   └── Classification -> Tree Ensembles (XGBoost: Sequential residual boosting)
+├── 2. Unsupervised Learning (Latent Structure)
+│   ├── Clustering -> K-Means (Sensitive to outliers) vs DBSCAN (Density-based)
+│   └── Dimensionality Reduction -> PCA (Eigenvalue variance) vs t-SNE
+└── [Cross-Branch Link]: L2 Regularization in Branch 1 is mathematically equivalent to a Gaussian Prior (MAP estimation) in Bayesian Branch 3.</div>
+
+  <h2 style="margin:32px 0 16px;">Frequently Asked Questions</h2>
+  <div class="faq-item"><h3>How does this complement NotebookLM's built-in Mind Map button?</h3><p style="color:var(--muted)">NotebookLM's native Mind Map creates an interactive visual node tree, while running this prompt generates the prerequisite learning order and cross-branch connections that hierarchical trees miss.</p></div><div class="faq-item"><h3>Can I export the text tree into Obsidian, Notion, or XMind?</h3><p style="color:var(--muted)">Yes! The indented tree structure pastes directly into XMind, Mermaid.js, Notion toggles, or Obsidian canvas files.</p></div><div class="faq-item"><h3>How many PDFs can I combine into one Mind Map?</h3><p style="color:var(--muted)">You can select an entire semester's worth of lecture PDFs (10–30 files) to map how all chapters connect before finals.</p></div>
+
+  <h2 style="margin-top:40px;">Related Steering Prompts & Workflows</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM steering prompt for UPSC CSE Polity (Laxmikanth). Generate statement-based Prelims MCQs, Articles cheat sheets, and debate podcasts.</p>
+      </div>
+      <a href="/exam-prompts/upsc-polity-laxmikanth/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Extract every line-by-line NCERT Biology trap, scientist name, year, and diagram label for NEET UG using this copy-paste NotebookLM study prompt.</p>
+      </div>
+      <a href="/exam-prompts/neet-biology-ncert-recall/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/usmle-clinical-vignette/">USMLE Step 1 & 2 Clinical Vignette & Differential Diagnosis Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert medical lecture PDFs and pathology notes into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and audio rounds.</p>
+      </div>
+      <a href="/exam-prompts/usmle-clinical-vignette/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div>
+  </div>
+</main>
+
+<div id="copyToast" class="toast">
+  <strong>✓ Prompt Copied!</strong>
+  <p style="font-size:0.88rem; color:var(--muted); margin:6px 0 10px;">Want the next workflow in this series?</p>
+  <a href="/exam-prompts/upsc-polity-laxmikanth/" style="font-weight:700;">Try: UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini) &rarr;</a>
+</div>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 NotePromptPin — Fast Copy-Paste Steering Prompts & Workflows for Gemini Notebook (NotebookLM). Not affiliated with Google LLC.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

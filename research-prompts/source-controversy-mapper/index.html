@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conflicting Sources & Contradiction Mapper Prompt (NotebookLM)</title>
+  <meta name="description" content="Instantly spot where academic papers, witness statements, legal contracts, or policy reports contradict each other using this NotebookLM comparison prompt.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://notepromptpin.com/research-prompts/source-controversy-mapper/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Conflicting Sources & Contradiction Mapper Prompt (NotebookLM)">
+  <meta property="og:description" content="Instantly spot where academic papers, witness statements, legal contracts, or policy reports contradict each other using this NotebookLM comparison prompt.">
+  <meta property="og:url" content="https://notepromptpin.com/research-prompts/source-controversy-mapper/">
+  <meta property="og:image" content="https://notepromptpin.com/assets/images/source-controversy-mapper.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do standard AI summaries miss contradictions between PDFs?","acceptedAnswer":{"@type":"Answer","text":"By default, LLMs try to blend all uploaded sources into a smooth, agreeable summary. Explicitly ordering the model to ignore consensus and build a Head-to-Head Contradiction Matrix forces it to surface conflicts."}},{"@type":"Question","name":"Can lawyers and paralegals use this for deposition and contract review?","acceptedAnswer":{"@type":"Answer","text":"Yes. Uploading multiple witness statements, briefs, or contract versions with this prompt immediately highlights timeline and factual discrepancies with exact page citations."}},{"@type":"Question","name":"How do I turn these contradictions into an Audio Debate?","acceptedAnswer":{"@type":"Answer","text":"Copy the generated Contradiction Matrix into a note, select 'Debate' in Audio Overview, and instruct Host A to defend Source A while Host B cross-examines using Source B."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">NotePromptPin<span>.</span></a>
+    <nav class="nav-links"><a href="/exam-prompts/">Exam & Study Systems</a><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a><a href="/infographic-prompts/">Infographic & Mind Maps</a><a href="/audio-video-prompts/">Audio & Video Overviews</a><a href="/research-prompts/">Deep Research & Work</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/research-prompts/">Deep Research & Work</a> &rsaquo; Conflicting Sources & Contradiction Mapper Prompt (NotebookLM)</div>
+    <h1>Conflicting Sources & Contradiction Mapper Prompt (NotebookLM)</h1>
+    <p class="lead">Instantly spot where academic papers, witness statements, legal contracts, or policy reports contradict each other using this NotebookLM comparison prompt.</p>
+  </section>
+
+  <section class="customizer">
+    <strong>⚡ Live Prompt Customizer (Updates Variables Below Automatically)</strong>
+    <div class="customizer-grid">
+      <div>
+        <label>1. Your Topic / Chapter</label>
+        <input type="text" id="varTopic" value="Conflicting Empirical Claims & Policy Recommendations Across Sources" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>2. Target Audience / Exam Level</label>
+        <input type="text" id="varLevel" value="Litigators, Policy Analysts, Investigative Journalists & Researchers" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>3. Specific Output Focus</label>
+        <input type="text" id="varFocus" value="Direct Factual Contradictions, Disputed Numbers, and Underlying Assumption Clashes" oninput="updatePromptVariables()">
+      </div>
+    </div>
+  </section>
+
+  <textarea id="rawPromptTemplate" style="display:none">Act as a Forensic Comparative Analyst. Cross-examine all uploaded documents on [TOPIC] for [LEVEL], hunting specifically for [FOCUS]. Ignore areas of general agreement and focus exclusively on where the sources clash.
+
+Generate this 4-Part Contradiction Audit:
+
+1. HEAD-TO-HEAD CONTRADICTION MATRIX:
+Build a table with columns: [Disputed Point / Metric] | [Camp A Claim & Direct Quote + Citation] | [Camp B Counter-Claim & Direct Quote + Citation] | [Root Cause of Disagreement].
+
+2. NUMERICAL & TIMELINE DISCREPANCIES:
+Flag every instance where two documents cite different numbers, dates, percentages, or definitions for the exact same event or phenomenon.
+
+3. HIDDEN ASSUMPTION & INCENTIVE AUDIT:
+Explain *why* the sources reach opposite conclusions—such as differing baseline timeframes, funding/institutional bias, definitions of success, or excluded datasets.
+
+4. UNRESOLVED VERIFICATION QUESTIONS:
+List the top 5 specific data points an investigator or researcher must independently verify to settle the dispute between these documents.</textarea>
+
+  <section class="prompt-box">
+    <div class="prompt-header">
+      <span class="tag">1-Click Steering Prompt</span>
+      <button id="copyBtn" class="copy-btn" onclick="copySteeringPrompt()">Copy Steering Prompt</button>
+    </div>
+    <pre id="promptDisplay" class="prompt-content"></pre>
+  </section>
+
+  <section class="preview-img-box">
+    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:10px;">📸 Visual Output Preview (Save your 1200x675px screenshot as <code>/assets/images/source-controversy-mapper.webp</code>)</p>
+    <img src="/assets/images/source-controversy-mapper.webp" alt="Conflicting Sources & Contradiction Mapper Prompt (NotebookLM) Output Preview" width="1200" height="675" loading="eager" onerror="this.style.display='none'">
+  </section>
+
+  <h2 style="margin-top:32px;">Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>NotebookLM Chat + Audio Overview (Debate Mode)</td></tr>
+    <tr><th>Best Source Files</th><td>2 to 20 competing research papers, legal depositions, policy briefs, or analyst reports</td></tr>
+    <tr><th>Compatible Tools</th><td>Google NotebookLM (Gemini Notebook), Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2>Sample Output Preview (Information Gain Benchmark)</h2>
+  <div class="sample-output">| Disputed Point | Source A (Industry Report [1]) | Source B (Independent Audit [3]) | Root Cause of Clash |
+| :--- | :--- | :--- | :--- |
+| Net Emissions Drop | '-42% reduction by 2025' | '-11% actual reduction' | Source A excludes Scope 3 supply-chain emissions |
+| Unit Defect Rate | '0.4% failure rate' | '3.8% field return rate' | Source A measured factory QA; Source B measured 12-month field usage |</div>
+
+  <h2 style="margin:32px 0 16px;">Frequently Asked Questions</h2>
+  <div class="faq-item"><h3>Why do standard AI summaries miss contradictions between PDFs?</h3><p style="color:var(--muted)">By default, LLMs try to blend all uploaded sources into a smooth, agreeable summary. Explicitly ordering the model to ignore consensus and build a Head-to-Head Contradiction Matrix forces it to surface conflicts.</p></div><div class="faq-item"><h3>Can lawyers and paralegals use this for deposition and contract review?</h3><p style="color:var(--muted)">Yes. Uploading multiple witness statements, briefs, or contract versions with this prompt immediately highlights timeline and factual discrepancies with exact page citations.</p></div><div class="faq-item"><h3>How do I turn these contradictions into an Audio Debate?</h3><p style="color:var(--muted)">Copy the generated Contradiction Matrix into a note, select 'Debate' in Audio Overview, and instruct Host A to defend Source A while Host B cross-examines using Source B.</p></div>
+
+  <h2 style="margin-top:40px;">Related Steering Prompts & Workflows</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM steering prompt for UPSC CSE Polity (Laxmikanth). Generate statement-based Prelims MCQs, Articles cheat sheets, and debate podcasts.</p>
+      </div>
+      <a href="/exam-prompts/upsc-polity-laxmikanth/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Extract every line-by-line NCERT Biology trap, scientist name, year, and diagram label for NEET UG using this copy-paste NotebookLM study prompt.</p>
+      </div>
+      <a href="/exam-prompts/neet-biology-ncert-recall/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/usmle-clinical-vignette/">USMLE Step 1 & 2 Clinical Vignette & Differential Diagnosis Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert medical lecture PDFs and pathology notes into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and audio rounds.</p>
+      </div>
+      <a href="/exam-prompts/usmle-clinical-vignette/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div>
+  </div>
+</main>
+
+<div id="copyToast" class="toast">
+  <strong>✓ Prompt Copied!</strong>
+  <p style="font-size:0.88rem; color:var(--muted); margin:6px 0 10px;">Want the next workflow in this series?</p>
+  <a href="/exam-prompts/upsc-polity-laxmikanth/" style="font-weight:700;">Try: UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini) &rarr;</a>
+</div>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 NotePromptPin — Fast Copy-Paste Steering Prompts & Workflows for Gemini Notebook (NotebookLM). Not affiliated with Google LLC.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-PDF Literature Review Consensus Matrix Prompt (NotebookLM)</title>
+  <meta name="description" content="Synthesize 10 to 50 academic papers in seconds. Copy-paste this NotebookLM literature review prompt to extract scientific consensus, sample sizes, and citations.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://notepromptpin.com/research-prompts/literature-review-consensus/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Multi-PDF Literature Review Consensus Matrix Prompt (NotebookLM)">
+  <meta property="og:description" content="Synthesize 10 to 50 academic papers in seconds. Copy-paste this NotebookLM literature review prompt to extract scientific consensus, sample sizes, and citations.">
+  <meta property="og:url" content="https://notepromptpin.com/research-prompts/literature-review-consensus/">
+  <meta property="og:image" content="https://notepromptpin.com/assets/images/literature-review-consensus.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does NotebookLM hallucinate citations when comparing multiple PDFs?","acceptedAnswer":{"@type":"Answer","text":"NotebookLM is source-grounded and links every claim to an inline citation number that opens the exact passage in your uploaded PDF, making it ideal for verifying systematic reviews."}},{"@type":"Question","name":"How many research PDFs can I analyze at once with this prompt?","acceptedAnswer":{"@type":"Answer","text":"You can select between 5 and 50 uploaded PDFs in a single notebook. For large tables, run the prompt on 10–15 papers per thematic cluster for maximum detail."}},{"@type":"Question","name":"Can I copy the generated literature matrix into Word or LaTeX?","acceptedAnswer":{"@type":"Answer","text":"Yes, NotebookLM outputs clean Markdown tables that paste directly into Microsoft Word, Google Docs, Notion, or LaTeX table converters."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">NotePromptPin<span>.</span></a>
+    <nav class="nav-links"><a href="/exam-prompts/">Exam & Study Systems</a><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a><a href="/infographic-prompts/">Infographic & Mind Maps</a><a href="/audio-video-prompts/">Audio & Video Overviews</a><a href="/research-prompts/">Deep Research & Work</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/research-prompts/">Deep Research & Work</a> &rsaquo; Multi-PDF Literature Review Consensus Matrix Prompt (NotebookLM)</div>
+    <h1>Multi-PDF Literature Review Consensus Matrix Prompt (NotebookLM)</h1>
+    <p class="lead">Synthesize 10 to 50 academic papers in seconds. Copy-paste this NotebookLM literature review prompt to extract scientific consensus, sample sizes, and citations.</p>
+  </section>
+
+  <section class="customizer">
+    <strong>⚡ Live Prompt Customizer (Updates Variables Below Automatically)</strong>
+    <div class="customizer-grid">
+      <div>
+        <label>1. Your Topic / Chapter</label>
+        <input type="text" id="varTopic" value="Empirical Findings & Methodological Consensus Across Uploaded Papers" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>2. Target Audience / Exam Level</label>
+        <input type="text" id="varLevel" value="PhD Researchers & Systematic Review Authors" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>3. Specific Output Focus</label>
+        <input type="text" id="varFocus" value="Sample Sizes, Statistical Significance, Convergent Findings, and Outliers" oninput="updatePromptVariables()">
+      </div>
+    </div>
+  </section>
+
+  <textarea id="rawPromptTemplate" style="display:none">Act as a Principal Systematic Review Methodologist. Conduct a rigorous cross-source synthesis across all uploaded research papers regarding [TOPIC] for [LEVEL], focusing strictly on [FOCUS].
+
+Produce a 4-Part Evidence Synthesis strictly grounded in inline source citations:
+
+1. MASTER LITERATURE EXTRACTION TABLE:
+Build a Markdown table with columns: [Author/Year & Citation] | [Sample Size / Dataset] | [Methodology Used] | [Primary Quantitative Finding] | [Stated Limitations]. Include every uploaded paper.
+
+2. CORE SCIENTIFIC CONSENSUS (Convergent Evidence):
+Identify the exact claims where 3 or more independent papers reach the same conclusion. State the strength of evidence and cite every supporting source inline.
+
+3. METHODOLOGICAL & EMPIRICAL DIVERGENCE (Outliers):
+Highlight any paper whose findings contradict the majority consensus. Explain whether the divergence stems from sample size, population differences, measurement instruments, or timeframe.
+
+4. SYNTHESIS PARAGRAPH FOR MANUSCRIPT DRAFTING:
+Write a dense, academic-grade literature review paragraph synthesizing how the field has evolved across these sources, using neutral scholarly prose with bracketed citations.</textarea>
+
+  <section class="prompt-box">
+    <div class="prompt-header">
+      <span class="tag">1-Click Steering Prompt</span>
+      <button id="copyBtn" class="copy-btn" onclick="copySteeringPrompt()">Copy Steering Prompt</button>
+    </div>
+    <pre id="promptDisplay" class="prompt-content"></pre>
+  </section>
+
+  <section class="preview-img-box">
+    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:10px;">📸 Visual Output Preview (Save your 1200x675px screenshot as <code>/assets/images/literature-review-consensus.webp</code>)</p>
+    <img src="/assets/images/literature-review-consensus.webp" alt="Multi-PDF Literature Review Consensus Matrix Prompt (NotebookLM) Output Preview" width="1200" height="675" loading="eager" onerror="this.style.display='none'">
+  </section>
+
+  <h2 style="margin-top:32px;">Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>NotebookLM Chat / Source Synthesis</td></tr>
+    <tr><th>Best Source Files</th><td>5 to 50 Peer-Reviewed Journal Articles or Clinical Trial PDFs</td></tr>
+    <tr><th>Compatible Tools</th><td>Google NotebookLM (Gemini Notebook), Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2>Sample Output Preview (Information Gain Benchmark)</h2>
+  <div class="sample-output">| Study (Source) | Sample / N | Methodology | Key Quantitative Result | Stated Limitation |
+| :--- | :--- | :--- | :--- | :--- |
+| Source [1] | N = 1,420 | Double-blind RCT | +24.6% improvement (p < 0.001) | 12-week follow-up ceiling |
+| Source [2] | N = 380 | Longitudinal Cohort | +19.1% sustained effect at 24m | Single-center recruitment |
+
+• Convergent Consensus: Across Sources [1, 2, 4, 5], early intervention consistently reduces baseline variance by 18–25% regardless of cohort age.</div>
+
+  <h2 style="margin:32px 0 16px;">Frequently Asked Questions</h2>
+  <div class="faq-item"><h3>Does NotebookLM hallucinate citations when comparing multiple PDFs?</h3><p style="color:var(--muted)">NotebookLM is source-grounded and links every claim to an inline citation number that opens the exact passage in your uploaded PDF, making it ideal for verifying systematic reviews.</p></div><div class="faq-item"><h3>How many research PDFs can I analyze at once with this prompt?</h3><p style="color:var(--muted)">You can select between 5 and 50 uploaded PDFs in a single notebook. For large tables, run the prompt on 10–15 papers per thematic cluster for maximum detail.</p></div><div class="faq-item"><h3>Can I copy the generated literature matrix into Word or LaTeX?</h3><p style="color:var(--muted)">Yes, NotebookLM outputs clean Markdown tables that paste directly into Microsoft Word, Google Docs, Notion, or LaTeX table converters.</p></div>
+
+  <h2 style="margin-top:40px;">Related Steering Prompts & Workflows</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM steering prompt for UPSC CSE Polity (Laxmikanth). Generate statement-based Prelims MCQs, Articles cheat sheets, and debate podcasts.</p>
+      </div>
+      <a href="/exam-prompts/upsc-polity-laxmikanth/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Extract every line-by-line NCERT Biology trap, scientist name, year, and diagram label for NEET UG using this copy-paste NotebookLM study prompt.</p>
+      </div>
+      <a href="/exam-prompts/neet-biology-ncert-recall/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/usmle-clinical-vignette/">USMLE Step 1 & 2 Clinical Vignette & Differential Diagnosis Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert medical lecture PDFs and pathology notes into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and audio rounds.</p>
+      </div>
+      <a href="/exam-prompts/usmle-clinical-vignette/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div>
+  </div>
+</main>
+
+<div id="copyToast" class="toast">
+  <strong>✓ Prompt Copied!</strong>
+  <p style="font-size:0.88rem; color:var(--muted); margin:6px 0 10px;">Want the next workflow in this series?</p>
+  <a href="/exam-prompts/upsc-polity-laxmikanth/" style="font-weight:700;">Try: UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini) &rarr;</a>
+</div>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 NotePromptPin — Fast Copy-Paste Steering Prompts & Workflows for Gemini Notebook (NotebookLM). Not affiliated with Google LLC.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

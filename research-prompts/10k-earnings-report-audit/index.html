@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10-K Financial Statement & Earnings Call Red-Flag Prompt (NotebookLM)</title>
+  <meta name="description" content="Analyze SEC 10-K filings, annual reports, and earnings call transcripts in NotebookLM to uncover accounting red flags, margin drivers, and management spin.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://notepromptpin.com/research-prompts/10k-earnings-report-audit/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="10-K Financial Statement & Earnings Call Red-Flag Prompt (NotebookLM)">
+  <meta property="og:description" content="Analyze SEC 10-K filings, annual reports, and earnings call transcripts in NotebookLM to uncover accounting red flags, margin drivers, and management spin.">
+  <meta property="og:url" content="https://notepromptpin.com/research-prompts/10k-earnings-report-audit/">
+  <meta property="og:image" content="https://notepromptpin.com/assets/images/10k-earnings-report-audit.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why combine the 10-K PDF with the Earnings Call Transcript in one notebook?","acceptedAnswer":{"@type":"Answer","text":"Executives often give upbeat narratives on the earnings call while burying legal and accounting risks in the 10-K footnotes. Uploading both lets NotebookLM cross-check management's spoken claims against the audited tables."}},{"@type":"Question","name":"Does this work for Indian BSE/NSE Annual Reports and DRHP filings?","acceptedAnswer":{"@type":"Answer","text":"Yes! Upload any Indian company's Annual Report PDF, Concall Transcript, or IPO DRHP to audit related-party transactions, contingent liabilities, and working capital cycles."}},{"@type":"Question","name":"Can I listen to an audio debate on a stock before investing?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use Studio -> Audio Overview -> Debate Mode and ask Host A to pitch the Bull Case while Host B pitches the Bear Case using the 10-K footnotes."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">NotePromptPin<span>.</span></a>
+    <nav class="nav-links"><a href="/exam-prompts/">Exam & Study Systems</a><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a><a href="/infographic-prompts/">Infographic & Mind Maps</a><a href="/audio-video-prompts/">Audio & Video Overviews</a><a href="/research-prompts/">Deep Research & Work</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/research-prompts/">Deep Research & Work</a> &rsaquo; 10-K Financial Statement & Earnings Call Red-Flag Prompt (NotebookLM)</div>
+    <h1>10-K Financial Statement & Earnings Call Red-Flag Prompt (NotebookLM)</h1>
+    <p class="lead">Analyze SEC 10-K filings, annual reports, and earnings call transcripts in NotebookLM to uncover accounting red flags, margin drivers, and management spin.</p>
+  </section>
+
+  <section class="customizer">
+    <strong>⚡ Live Prompt Customizer (Updates Variables Below Automatically)</strong>
+    <div class="customizer-grid">
+      <div>
+        <label>1. Your Topic / Chapter</label>
+        <input type="text" id="varTopic" value="Revenue Quality, Margin Compression & Footnote Risk Factors" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>2. Target Audience / Exam Level</label>
+        <input type="text" id="varLevel" value="Equity Research Analysts, Value Investors & CFOs" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>3. Specific Output Focus</label>
+        <input type="text" id="varFocus" value="GAAP vs Non-GAAP Adjustments, Cash Flow Divergence, Footnote Contingencies, and Guidance Shifts" oninput="updatePromptVariables()">
+      </div>
+    </div>
+  </section>
+
+  <textarea id="rawPromptTemplate" style="display:none">Act as a Forensic Equity Research Analyst and Short-Seller Accountant. Scrutinize the uploaded financial filings and earnings transcripts focusing on [TOPIC] for [LEVEL], prioritizing [FOCUS].
+
+Conduct this 4-Part Forensic Financial Audit strictly grounded in the filings:
+
+1. CORE KPI & MARGIN BRIDGE TABLE:
+Extract YoY and QoQ trends for Revenue, Gross Margin, Operating Income, Free Cash Flow, and Segment performance. Explicitly separate organic volume growth from price increases or acquisitions.
+
+2. FORENSIC RED-FLAG & FOOTNOTE SCAN:
+Audit the footnotes and MD&A for warning signs: widening gaps between GAAP Net Income and Non-GAAP Adjusted EBITDA, Operating Cash Flow lagging Net Income, rising Days Sales Outstanding (DSO), inventory buildup, or off-balance-sheet commitments.
+
+3. MANAGEMENT TONE & GUIDANCE SHIFT TRACKER:
+Compare what management promised in prior periods or opening remarks against the tough questions asked by analysts during the Q&A session. Highlight evasive answers.
+
+4. BULL VS BEAR INVESTMENT THESIS SUMMARY:
+Present the 3 strongest data-backed Bull catalysts alongside the 3 most dangerous Bear risks with exact page citations.</textarea>
+
+  <section class="prompt-box">
+    <div class="prompt-header">
+      <span class="tag">1-Click Steering Prompt</span>
+      <button id="copyBtn" class="copy-btn" onclick="copySteeringPrompt()">Copy Steering Prompt</button>
+    </div>
+    <pre id="promptDisplay" class="prompt-content"></pre>
+  </section>
+
+  <section class="preview-img-box">
+    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:10px;">📸 Visual Output Preview (Save your 1200x675px screenshot as <code>/assets/images/10k-earnings-report-audit.webp</code>)</p>
+    <img src="/assets/images/10k-earnings-report-audit.webp" alt="10-K Financial Statement & Earnings Call Red-Flag Prompt (NotebookLM) Output Preview" width="1200" height="675" loading="eager" onerror="this.style.display='none'">
+  </section>
+
+  <h2 style="margin-top:32px;">Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>NotebookLM Chat + Audio Overview (Critique Mode)</td></tr>
+    <tr><th>Best Source Files</th><td>Annual Report (10-K / 10-Q PDF), Footnotes, and recent Earnings Call Transcripts</td></tr>
+    <tr><th>Compatible Tools</th><td>Google NotebookLM (Gemini Notebook), Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2>Sample Output Preview (Information Gain Benchmark)</h2>
+  <div class="sample-output">[Forensic Red-Flag Alert - Source 1, Footnote 14 & Cash Flow Statement]
+• GAAP vs Non-GAAP Divergence: Management headlines '+18% Adjusted EBITDA growth', but excludes $142M in recurring stock-based compensation and $38M in 'restructuring charges' taken for 3 consecutive years.
+• Working Capital Signal: Accounts Receivable grew +29% YoY while Revenue grew only +11% YoY (DSO expanded from 44 to 56 days), indicating aggressive quarter-end channel stuffing.</div>
+
+  <h2 style="margin:32px 0 16px;">Frequently Asked Questions</h2>
+  <div class="faq-item"><h3>Why combine the 10-K PDF with the Earnings Call Transcript in one notebook?</h3><p style="color:var(--muted)">Executives often give upbeat narratives on the earnings call while burying legal and accounting risks in the 10-K footnotes. Uploading both lets NotebookLM cross-check management's spoken claims against the audited tables.</p></div><div class="faq-item"><h3>Does this work for Indian BSE/NSE Annual Reports and DRHP filings?</h3><p style="color:var(--muted)">Yes! Upload any Indian company's Annual Report PDF, Concall Transcript, or IPO DRHP to audit related-party transactions, contingent liabilities, and working capital cycles.</p></div><div class="faq-item"><h3>Can I listen to an audio debate on a stock before investing?</h3><p style="color:var(--muted)">Yes. Use Studio -> Audio Overview -> Debate Mode and ask Host A to pitch the Bull Case while Host B pitches the Bear Case using the 10-K footnotes.</p></div>
+
+  <h2 style="margin-top:40px;">Related Steering Prompts & Workflows</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM steering prompt for UPSC CSE Polity (Laxmikanth). Generate statement-based Prelims MCQs, Articles cheat sheets, and debate podcasts.</p>
+      </div>
+      <a href="/exam-prompts/upsc-polity-laxmikanth/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Extract every line-by-line NCERT Biology trap, scientist name, year, and diagram label for NEET UG using this copy-paste NotebookLM study prompt.</p>
+      </div>
+      <a href="/exam-prompts/neet-biology-ncert-recall/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/usmle-clinical-vignette/">USMLE Step 1 & 2 Clinical Vignette & Differential Diagnosis Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert medical lecture PDFs and pathology notes into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and audio rounds.</p>
+      </div>
+      <a href="/exam-prompts/usmle-clinical-vignette/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div>
+  </div>
+</main>
+
+<div id="copyToast" class="toast">
+  <strong>✓ Prompt Copied!</strong>
+  <p style="font-size:0.88rem; color:var(--muted); margin:6px 0 10px;">Want the next workflow in this series?</p>
+  <a href="/exam-prompts/upsc-polity-laxmikanth/" style="font-weight:700;">Try: UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini) &rarr;</a>
+</div>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 NotePromptPin — Fast Copy-Paste Steering Prompts & Workflows for Gemini Notebook (NotebookLM). Not affiliated with Google LLC.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

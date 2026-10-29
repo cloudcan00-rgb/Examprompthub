@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhD Research Gap & Methodology Limitation Finder Prompt (NotebookLM)</title>
+  <meta name="description" content="Find original PhD thesis topics and grant proposal angles by extracting unaddressed research gaps and methodological flaws from 10+ papers in NotebookLM.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://notepromptpin.com/research-prompts/research-gap-methodology-audit/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="PhD Research Gap & Methodology Limitation Finder Prompt (NotebookLM)">
+  <meta property="og:description" content="Find original PhD thesis topics and grant proposal angles by extracting unaddressed research gaps and methodological flaws from 10+ papers in NotebookLM.">
+  <meta property="og:url" content="https://notepromptpin.com/research-prompts/research-gap-methodology-audit/">
+  <meta property="og:image" content="https://notepromptpin.com/assets/images/research-gap-methodology-audit.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does this help PhD students find a thesis topic faster?","acceptedAnswer":{"@type":"Answer","text":"Instead of reading 30 papers over two months to spot what hasn't been done, this prompt aggregates every author's 'Limitations' and 'Future Work' section into one cross-referenced table in 30 seconds."}},{"@type":"Question","name":"What years of papers should I upload for finding research gaps?","acceptedAnswer":{"@type":"Answer","text":"Upload papers from the last 2 to 4 years so the 'Future Work' gaps you extract haven't already been solved by newer publications."}},{"@type":"Question","name":"Can I use this to peer-review a manuscript draft?","acceptedAnswer":{"@type":"Answer","text":"Yes. Upload a single manuscript PDF alongside 5 foundational papers in the field to audit its methodological blind spots."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">NotePromptPin<span>.</span></a>
+    <nav class="nav-links"><a href="/exam-prompts/">Exam & Study Systems</a><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a><a href="/infographic-prompts/">Infographic & Mind Maps</a><a href="/audio-video-prompts/">Audio & Video Overviews</a><a href="/research-prompts/">Deep Research & Work</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/research-prompts/">Deep Research & Work</a> &rsaquo; PhD Research Gap & Methodology Limitation Finder Prompt (NotebookLM)</div>
+    <h1>PhD Research Gap & Methodology Limitation Finder Prompt (NotebookLM)</h1>
+    <p class="lead">Find original PhD thesis topics and grant proposal angles by extracting unaddressed research gaps and methodological flaws from 10+ papers in NotebookLM.</p>
+  </section>
+
+  <section class="customizer">
+    <strong>⚡ Live Prompt Customizer (Updates Variables Below Automatically)</strong>
+    <div class="customizer-grid">
+      <div>
+        <label>1. Your Topic / Chapter</label>
+        <input type="text" id="varTopic" value="Unexplored Research Variables & Methodological Bottlenecks" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>2. Target Audience / Exam Level</label>
+        <input type="text" id="varLevel" value="PhD Candidates, Postdoctoral Fellows & Grant Writers" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>3. Specific Output Focus</label>
+        <input type="text" id="varFocus" value="Future Work Sections, Threat to Validity Patterns, and Novel Thesis Proposals" oninput="updatePromptVariables()">
+      </div>
+    </div>
+  </section>
+
+  <textarea id="rawPromptTemplate" style="display:none">Act as a Senior Dissertation Advisor and Peer Reviewer. Audit the uploaded body of literature on [TOPIC] for a [LEVEL], focusing on [FOCUS].
+
+Execute this 4-Step Research Gap Discovery Protocol:
+
+1. AGGREGATED 'FUTURE WORK' & LIMITATIONS VAULT:
+Extract every explicit admission of limitation, boundary condition, and 'Future research should explore...' statement across all uploaded papers. Group them by theme with inline citations.
+
+2. SYSTEMIC METHODOLOGICAL BLIND SPOTS:
+Identify what *none* of the papers tested—such as under-sampled demographics, real-world vs lab environments, longitudinal durability, or unmeasured confounding variables.
+
+3. CONTRADICTORY FINDINGS REQUIRING ARBITRATION:
+Pinpoint any unresolved empirical conflict between two or more papers that a new decisive experiment could resolve.
+
+4. 3 PUBLISHABLE THESIS / GRANT PROPOSAL BLUEPRINTS:
+Synthesize the gaps above into 3 concrete, novel research proposals. For each proposal, specify: [Working Title] | [Exact Gap Addressed] | [Proposed Methodology / Dataset] | [Why Reviewers Will Care].</textarea>
+
+  <section class="prompt-box">
+    <div class="prompt-header">
+      <span class="tag">1-Click Steering Prompt</span>
+      <button id="copyBtn" class="copy-btn" onclick="copySteeringPrompt()">Copy Steering Prompt</button>
+    </div>
+    <pre id="promptDisplay" class="prompt-content"></pre>
+  </section>
+
+  <section class="preview-img-box">
+    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:10px;">📸 Visual Output Preview (Save your 1200x675px screenshot as <code>/assets/images/research-gap-methodology-audit.webp</code>)</p>
+    <img src="/assets/images/research-gap-methodology-audit.webp" alt="PhD Research Gap & Methodology Limitation Finder Prompt (NotebookLM) Output Preview" width="1200" height="675" loading="eager" onerror="this.style.display='none'">
+  </section>
+
+  <h2 style="margin-top:32px;">Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>NotebookLM Chat / Deep Research Synthesis</td></tr>
+    <tr><th>Best Source Files</th><td>5 to 25 recent peer-reviewed papers (last 3–5 years) in your target subfield</td></tr>
+    <tr><th>Compatible Tools</th><td>Google NotebookLM (Gemini Notebook), Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2>Sample Output Preview (Information Gain Benchmark)</h2>
+  <div class="sample-output">[Systemic Blind Spot Identified Across Sources 1–8]:
+• 7 of 8 uploaded studies evaluated model accuracy strictly on clean English benchmark datasets; zero studies tested robustness under code-switched multilingual noisy audio.
+
+[Novel Proposal Blueprint #1]:
+• Title: Cross-Lingual Noise Robustness in Low-Resource Clinical Speech Recognition
+• Gap Addressed: Resolves the limitation explicitly flagged in Source [2, p. 11] and Source [6, p. 8].
+• Methodology: Introduce synthetic acoustic degradation across 4 bilingual hospital cohorts (N=600).</div>
+
+  <h2 style="margin:32px 0 16px;">Frequently Asked Questions</h2>
+  <div class="faq-item"><h3>How does this help PhD students find a thesis topic faster?</h3><p style="color:var(--muted)">Instead of reading 30 papers over two months to spot what hasn't been done, this prompt aggregates every author's 'Limitations' and 'Future Work' section into one cross-referenced table in 30 seconds.</p></div><div class="faq-item"><h3>What years of papers should I upload for finding research gaps?</h3><p style="color:var(--muted)">Upload papers from the last 2 to 4 years so the 'Future Work' gaps you extract haven't already been solved by newer publications.</p></div><div class="faq-item"><h3>Can I use this to peer-review a manuscript draft?</h3><p style="color:var(--muted)">Yes. Upload a single manuscript PDF alongside 5 foundational papers in the field to audit its methodological blind spots.</p></div>
+
+  <h2 style="margin-top:40px;">Related Steering Prompts & Workflows</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM steering prompt for UPSC CSE Polity (Laxmikanth). Generate statement-based Prelims MCQs, Articles cheat sheets, and debate podcasts.</p>
+      </div>
+      <a href="/exam-prompts/upsc-polity-laxmikanth/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Extract every line-by-line NCERT Biology trap, scientist name, year, and diagram label for NEET UG using this copy-paste NotebookLM study prompt.</p>
+      </div>
+      <a href="/exam-prompts/neet-biology-ncert-recall/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/usmle-clinical-vignette/">USMLE Step 1 & 2 Clinical Vignette & Differential Diagnosis Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert medical lecture PDFs and pathology notes into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and audio rounds.</p>
+      </div>
+      <a href="/exam-prompts/usmle-clinical-vignette/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div>
+  </div>
+</main>
+
+<div id="copyToast" class="toast">
+  <strong>✓ Prompt Copied!</strong>
+  <p style="font-size:0.88rem; color:var(--muted); margin:6px 0 10px;">Want the next workflow in this series?</p>
+  <a href="/exam-prompts/upsc-polity-laxmikanth/" style="font-weight:700;">Try: UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini) &rarr;</a>
+</div>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 NotePromptPin — Fast Copy-Paste Steering Prompts & Workflows for Gemini Notebook (NotebookLM). Not affiliated with Google LLC.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

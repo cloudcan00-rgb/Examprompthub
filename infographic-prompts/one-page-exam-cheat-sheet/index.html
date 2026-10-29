@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One-Page Exam Cheat Sheet & Formula Infographic Prompt (NotebookLM)</title>
+  <meta name="description" content="Generate a high-density, single-page exam revision cheat sheet infographic from your textbook PDFs using NotebookLM Studio.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://notepromptpin.com/infographic-prompts/one-page-exam-cheat-sheet/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="One-Page Exam Cheat Sheet & Formula Infographic Prompt (NotebookLM)">
+  <meta property="og:description" content="Generate a high-density, single-page exam revision cheat sheet infographic from your textbook PDFs using NotebookLM Studio.">
+  <meta property="og:url" content="https://notepromptpin.com/infographic-prompts/one-page-exam-cheat-sheet/">
+  <meta property="og:image" content="https://notepromptpin.com/assets/images/one-page-exam-cheat-sheet.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does a 5-zone prompt work better for NotebookLM Infographics?","acceptedAnswer":{"@type":"Answer","text":"Without spatial zone instructions, AI infographic generators scatter text randomly. Specifying Top, Left, Center, Right, and Bottom zones forces a clean, readable poster hierarchy."}},{"@type":"Question","name":"How many pages of notes should I select before generating the infographic?","acceptedAnswer":{"@type":"Answer","text":"Deselect unrelated sources in your left panel and keep only 1 specific chapter or lecture checked so the cheat sheet stays focused and legible."}},{"@type":"Question","name":"Can I print this cheat sheet for offline revision?","acceptedAnswer":{"@type":"Answer","text":"Yes, the structured high-contrast layout is designed to be saved as a single image or PDF page for tablet annotation and printing."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">NotePromptPin<span>.</span></a>
+    <nav class="nav-links"><a href="/exam-prompts/">Exam & Study Systems</a><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a><a href="/infographic-prompts/">Infographic & Mind Maps</a><a href="/audio-video-prompts/">Audio & Video Overviews</a><a href="/research-prompts/">Deep Research & Work</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/infographic-prompts/">Infographic & Mind Maps</a> &rsaquo; One-Page Exam Cheat Sheet & Formula Infographic Prompt (NotebookLM)</div>
+    <h1>One-Page Exam Cheat Sheet & Formula Infographic Prompt (NotebookLM)</h1>
+    <p class="lead">Generate a high-density, single-page exam revision cheat sheet infographic from your textbook PDFs using NotebookLM Studio.</p>
+  </section>
+
+  <section class="customizer">
+    <strong>⚡ Live Prompt Customizer (Updates Variables Below Automatically)</strong>
+    <div class="customizer-grid">
+      <div>
+        <label>1. Your Topic / Chapter</label>
+        <input type="text" id="varTopic" value="Thermodynamics Laws & Equations" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>2. Target Audience / Exam Level</label>
+        <input type="text" id="varLevel" value="Last-Minute Exam Revision Students" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>3. Specific Output Focus</label>
+        <input type="text" id="varFocus" value="Formulas, Definitions, Common Pitfalls, and Mnemonics" oninput="updatePromptVariables()">
+      </div>
+    </div>
+  </section>
+
+  <textarea id="rawPromptTemplate" style="display:none">Generate a high-density, single-page Exam Revision Cheat Sheet Infographic on [TOPIC] designed for [LEVEL], focusing heavily on [FOCUS].
+
+Organize the visual canvas into 5 distinct, scannable zones:
+
+1. TOP BANNER (Core Concept in 1 Sentence):
+Define [TOPIC] in one plain-English sentence alongside the 3 most critical rules or principles.
+
+2. LEFT COLUMN (Formula / Rule Vault):
+Group all equations, statutory sections, or core definitions inside boxed callouts, explicitly labeling every variable and unit.
+
+3. CENTER ZONE (Visual Process / Decision Tree):
+Map the step-by-step problem-solving flow ('If X is given -> Apply Formula Y -> Check Boundary Condition Z').
+
+4. RIGHT COLUMN (Red-Flag Exam Traps):
+List the top 4 mistakes students make on exams (e.g., sign conventions, unit mismatches, or exception clauses) marked with warning badges.
+
+5. BOTTOM STRIP (Memory Mnemonic):
+Create a memorable acronym or visual association hook to lock in the sequence during exam pressure.</textarea>
+
+  <section class="prompt-box">
+    <div class="prompt-header">
+      <span class="tag">1-Click Steering Prompt</span>
+      <button id="copyBtn" class="copy-btn" onclick="copySteeringPrompt()">Copy Steering Prompt</button>
+    </div>
+    <pre id="promptDisplay" class="prompt-content"></pre>
+  </section>
+
+  <section class="preview-img-box">
+    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:10px;">📸 Visual Output Preview (Save your 1200x675px screenshot as <code>/assets/images/one-page-exam-cheat-sheet.webp</code>)</p>
+    <img src="/assets/images/one-page-exam-cheat-sheet.webp" alt="One-Page Exam Cheat Sheet & Formula Infographic Prompt (NotebookLM) Output Preview" width="1200" height="675" loading="eager" onerror="this.style.display='none'">
+  </section>
+
+  <h2 style="margin-top:32px;">Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>Studio -> Infographic / Visual Summary</td></tr>
+    <tr><th>Best Source Files</th><td>1 Textbook Chapter PDF, Lecture Slides, or Formula/Statute Notes</td></tr>
+    <tr><th>Compatible Tools</th><td>Google NotebookLM (Gemini Notebook), Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2>Sample Output Preview (Information Gain Benchmark)</h2>
+  <div class="sample-output">[Zone 2: Formula Vault] ΔU = Q - W (Sign Convention: +W when work is done BY system; -W when work is done ON system).
+[Zone 3: Decision Tree] Isothermal (ΔT=0 -> ΔU=0 -> Q=W) | Adiabatic (Q=0 -> ΔU=-W) | Isochoric (ΔV=0 -> W=0 -> ΔU=Q).
+[Zone 4: Exam Trap] Never forget to convert Celsius to Kelvin (K = °C + 273.15) before applying Ideal Gas Law in work ratios.</div>
+
+  <h2 style="margin:32px 0 16px;">Frequently Asked Questions</h2>
+  <div class="faq-item"><h3>Why does a 5-zone prompt work better for NotebookLM Infographics?</h3><p style="color:var(--muted)">Without spatial zone instructions, AI infographic generators scatter text randomly. Specifying Top, Left, Center, Right, and Bottom zones forces a clean, readable poster hierarchy.</p></div><div class="faq-item"><h3>How many pages of notes should I select before generating the infographic?</h3><p style="color:var(--muted)">Deselect unrelated sources in your left panel and keep only 1 specific chapter or lecture checked so the cheat sheet stays focused and legible.</p></div><div class="faq-item"><h3>Can I print this cheat sheet for offline revision?</h3><p style="color:var(--muted)">Yes, the structured high-contrast layout is designed to be saved as a single image or PDF page for tablet annotation and printing.</p></div>
+
+  <h2 style="margin-top:40px;">Related Steering Prompts & Workflows</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM steering prompt for UPSC CSE Polity (Laxmikanth). Generate statement-based Prelims MCQs, Articles cheat sheets, and debate podcasts.</p>
+      </div>
+      <a href="/exam-prompts/upsc-polity-laxmikanth/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Extract every line-by-line NCERT Biology trap, scientist name, year, and diagram label for NEET UG using this copy-paste NotebookLM study prompt.</p>
+      </div>
+      <a href="/exam-prompts/neet-biology-ncert-recall/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/usmle-clinical-vignette/">USMLE Step 1 & 2 Clinical Vignette & Differential Diagnosis Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert medical lecture PDFs and pathology notes into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and audio rounds.</p>
+      </div>
+      <a href="/exam-prompts/usmle-clinical-vignette/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div>
+  </div>
+</main>
+
+<div id="copyToast" class="toast">
+  <strong>✓ Prompt Copied!</strong>
+  <p style="font-size:0.88rem; color:var(--muted); margin:6px 0 10px;">Want the next workflow in this series?</p>
+  <a href="/exam-prompts/upsc-polity-laxmikanth/" style="font-weight:700;">Try: UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini) &rarr;</a>
+</div>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 NotePromptPin — Fast Copy-Paste Steering Prompts & Workflows for Gemini Notebook (NotebookLM). Not affiliated with Google LLC.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

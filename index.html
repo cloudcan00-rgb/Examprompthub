@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NotePromptPin — Copy-Paste NotebookLM Steering Prompts, Slide Decks & Study Systems</title>
+  <meta name="description" content="1-click copy-paste steering prompts for Gemini Notebook (NotebookLM) Slide Decks, Infographics, 45-Min Audio Podcasts, UPSC/NEET/USMLE Exam Prep, and Literature Reviews.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://notepromptpin.com/">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">NotePromptPin<span>.</span></a>
+    <nav class="nav-links"><a href="/exam-prompts/">Exam & Study Systems</a><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a><a href="/infographic-prompts/">Infographic & Mind Maps</a><a href="/audio-video-prompts/">Audio & Video Overviews</a><a href="/research-prompts/">Deep Research & Work</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <span class="tag">100% Free Copy-Paste Directory</span>
+    <h1>Turn NotebookLM & Gemini Into High-Precision Study Decks, Visual Infographics & Podcasts</h1>
+    <p class="lead">Stop getting generic summaries. Use tested 1-click steering prompts to control NotebookLM Slide Decks, Infographics, Cinematic Videos, Long Podcasts, and Exam Prep.</p>
+  </section>
+
+  <section class="customizer">
+    <h2>⚡ Quick Steering Prompt Builder</h2>
+    <div class="customizer-grid">
+      <div>
+        <label>Select Output Format</label>
+        <select id="homeMode" onchange="generateHomePrompt()">
+          <option value="Bento Grid Slide Deck Presentation">Slide Deck (PPT) Presentation</option>
+          <option value="One-Page High-Density Visual Infographic">Visual Infographic / Cheat Sheet</option>
+          <option value="45-Minute Deep-Dive Audio Podcast Script">Extended Audio Overview Podcast</option>
+          <option value="20-Question Exam Trap MCQ Quiz">Exam Prep MCQ & Active Recall Quiz</option>
+          <option value="Multi-Source Literature Consensus Matrix">Academic Literature Review Matrix</option>
+        </select>
+      </div>
+      <div>
+        <label>Select Expert Persona</label>
+        <select id="homeStyle" onchange="generateHomePrompt()">
+          <option value="Strict Competitive Exam Faculty">Strict Exam Examiner (UPSC/NEET/USMLE)</option>
+          <option value="McKinsey Strategy Consultant">Executive Strategy Consultant</option>
+          <option value="Feynman Technique Visual Educator">Feynman First-Principles Educator</option>
+          <option value="Systematic Literature Review Methodologist">PhD Research Methodologist</option>
+        </select>
+      </div>
+      <div>
+        <label>Your Subject / PDF Topic</label>
+        <input type="text" id="homeTopic" placeholder="e.g., Constitutional Law / Q3 SaaS Metrics" oninput="generateHomePrompt()">
+      </div>
+    </div>
+    <div class="prompt-box" style="margin-bottom:0;">
+      <div class="prompt-header">
+        <span class="tag">Instant Custom Prompt</span>
+        <button id="copyBtn" class="copy-btn" onclick="navigator.clipboard.writeText(document.getElementById('homePromptOut').textContent); this.textContent='✓ Copied!'">Copy Prompt</button>
+      </div>
+      <pre id="homePromptOut" class="prompt-content"></pre>
+    </div>
+  </section>
+
+  <h2 style="margin-top:36px;">Browse by Category (5 Core Hubs)</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">Category Hub</span>
+        <h3 style="font-size:1.2rem; margin-bottom:8px;"><a href="/exam-prompts/">Exam & Study Systems</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM & Gemini steering prompts for UPSC, NEET, USMLE, JEE, Bar Exam, and Coding Interviews.</p>
+      </div>
+      <a href="/exam-prompts/" style="margin-top:14px; font-weight:700;">Explore Exam & Study Systems &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">Category Hub</span>
+        <h3 style="font-size:1.2rem; margin-bottom:8px;"><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Visual presentation steering prompts for Bento Grid, McKinsey Consulting, Dark Mode, and Pitch Deck slides.</p>
+      </div>
+      <a href="/slide-deck-prompts/" style="margin-top:14px; font-weight:700;">Explore Slide Deck (PPT) Prompts &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">Category Hub</span>
+        <h3 style="font-size:1.2rem; margin-bottom:8px;"><a href="/infographic-prompts/">Infographic & Mind Maps</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Turn dense PDFs into 1-page cheat sheets, Manga comic explainers, flowcharts, and concept trees.</p>
+      </div>
+      <a href="/infographic-prompts/" style="margin-top:14px; font-weight:700;">Explore Infographic & Mind Maps &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">Category Hub</span>
+        <h3 style="font-size:1.2rem; margin-bottom:8px;"><a href="/audio-video-prompts/">Audio & Video Overviews</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Custom host personas, 45-minute podcast duration hacks, strict viva examiners, and Cinematic Video scripts.</p>
+      </div>
+      <a href="/audio-video-prompts/" style="margin-top:14px; font-weight:700;">Explore Audio & Video Overviews &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">Category Hub</span>
+        <h3 style="font-size:1.2rem; margin-bottom:8px;"><a href="/research-prompts/">Deep Research & Work</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Multi-PDF consensus matrices, contradiction mappers, research gap audits, and 10-K financial analysis prompts.</p>
+      </div>
+      <a href="/research-prompts/" style="margin-top:14px; font-weight:700;">Explore Deep Research & Work &rarr;</a>
+    </div>
+  </div>
+
+  <h2 style="margin-top:36px;">Featured Cornerstone Steering Prompts</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM steering prompt for UPSC CSE Polity (Laxmikanth). Generate statement-based Prelims MCQs, Articles cheat sheets, and debate podcasts.</p>
+      </div>
+      <a href="/exam-prompts/upsc-polity-laxmikanth/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Extract every line-by-line NCERT Biology trap, scientist name, year, and diagram label for NEET UG using this copy-paste NotebookLM study prompt.</p>
+      </div>
+      <a href="/exam-prompts/neet-biology-ncert-recall/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/usmle-clinical-vignette/">USMLE Step 1 & 2 Clinical Vignette & Differential Diagnosis Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert medical lecture PDFs and pathology notes into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and audio rounds.</p>
+      </div>
+      <a href="/exam-prompts/usmle-clinical-vignette/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/leetcode-system-design-prep/">Coding Interview & System Design AI Breakdown Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Master FAANG System Design and LeetCode DSA interviews by turning engineering whitepapers and docs into architecture trade-off matrices in NotebookLM.</p>
+      </div>
+      <a href="/exam-prompts/leetcode-system-design-prep/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">slide deck-prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/slide-deck-prompts/bento-grid-dark-mode-slides/">Bento Grid Dark Mode Slide Deck Prompt for NotebookLM & AI PPTs</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Turn any dull PDF or report into a sleek Apple-style Dark Mode Bento Grid presentation inside NotebookLM Studio with this copy-paste layout prompt.</p>
+      </div>
+      <a href="/slide-deck-prompts/bento-grid-dark-mode-slides/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">slide deck-prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/slide-deck-prompts/mckinsey-consulting-deck/">McKinsey Executive Presentation & Action-Title Slide Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Generate structured McKinsey, BCG, and Bain style executive consulting slide decks from raw PDFs using the Minto Pyramid Principle in NotebookLM.</p>
+      </div>
+      <a href="/slide-deck-prompts/mckinsey-consulting-deck/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">slide deck-prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/slide-deck-prompts/startup-investor-pitch-deck/">10-Slide Startup Pitch Deck Steering Prompt (NotebookLM PDF to PPT)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Transform your business plan, product memo, or whitepaper into a Sequoia & Y-Combinator style 10-slide investor pitch deck in NotebookLM Studio.</p>
+      </div>
+      <a href="/slide-deck-prompts/startup-investor-pitch-deck/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">slide deck-prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/slide-deck-prompts/academic-lecture-slides/">University Lecture & Thesis Defense Slide Deck Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert research papers, thesis chapters, or textbook PDFs into pedagogical university lecture slides or PhD defense presentations in NotebookLM.</p>
+      </div>
+      <a href="/slide-deck-prompts/academic-lecture-slides/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">infographic prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/infographic-prompts/one-page-exam-cheat-sheet/">One-Page Exam Cheat Sheet & Formula Infographic Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Generate a high-density, single-page exam revision cheat sheet infographic from your textbook PDFs using NotebookLM Studio.</p>
+      </div>
+      <a href="/infographic-prompts/one-page-exam-cheat-sheet/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">infographic prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/infographic-prompts/manga-comic-explainer/">Manga & Comic Strip Visual Explainer Infographic Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Turn boring history chapters, science concepts, or legal cases into an illustrated Japanese Manga / Comic Strip infographic inside NotebookLM Studio.</p>
+      </div>
+      <a href="/infographic-prompts/manga-comic-explainer/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">infographic prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/infographic-prompts/process-flowchart-timeline/">Step-by-Step Process Flowchart & Historical Timeline Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert dense SOPs, historical eras, or biological pathways into a clean chronological timeline and decision flowchart infographic in NotebookLM.</p>
+      </div>
+      <a href="/infographic-prompts/process-flowchart-timeline/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">infographic prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/infographic-prompts/syllabus-mind-map-tree/">Complete Syllabus & Concept Hierarchy Mind Map Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Generate a multi-level hierarchical concept tree and syllabus mind map from your textbooks and PDFs using NotebookLM's Mind Map & Chat Studio.</p>
+      </div>
+      <a href="/infographic-prompts/syllabus-mind-map-tree/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">audio video-prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/audio-video-prompts/45-minute-long-podcast-hack/">45-Minute Extended Deep-Dive Audio Podcast Prompt Hack (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Stop getting short 8-minute summaries. Use this copy-paste NotebookLM Audio Overview steering prompt to force a comprehensive 35-to-45-minute deep dive podcast.</p>
+      </div>
+      <a href="/audio-video-prompts/45-minute-long-podcast-hack/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">audio video-prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/audio-video-prompts/strict-viva-interview-hosts/">Mock Viva & Strict Examiner Debate Audio Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Turn NotebookLM Audio Overviews into a ruthless PhD viva, medical oral board, or job interview cross-examination using this custom host persona prompt.</p>
+      </div>
+      <a href="/audio-video-prompts/strict-viva-interview-hosts/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">audio video-prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/audio-video-prompts/cinematic-documentary-video/">Cinematic Documentary Video Overview Steering Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Generate gripping BBC/Netflix style Cinematic Video Overviews in NotebookLM Studio with consistent visual motifs, dramatic pacing, and narrative arcs.</p>
+      </div>
+      <a href="/audio-video-prompts/cinematic-documentary-video/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">audio video-prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/audio-video-prompts/feynman-technique-explainer/">Feynman Technique Beginner-to-Expert Audio & Video Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Master any complex math, physics, finance, or coding paper in 10 minutes using this 4-Level Feynman Technique NotebookLM Audio & Video prompt.</p>
+      </div>
+      <a href="/audio-video-prompts/feynman-technique-explainer/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">research prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/research-prompts/literature-review-consensus/">Multi-PDF Literature Review Consensus Matrix Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Synthesize 10 to 50 academic papers in seconds. Copy-paste this NotebookLM literature review prompt to extract scientific consensus, sample sizes, and citations.</p>
+      </div>
+      <a href="/research-prompts/literature-review-consensus/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">research prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/research-prompts/source-controversy-mapper/">Conflicting Sources & Contradiction Mapper Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Instantly spot where academic papers, witness statements, legal contracts, or policy reports contradict each other using this NotebookLM comparison prompt.</p>
+      </div>
+      <a href="/research-prompts/source-controversy-mapper/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">research prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/research-prompts/research-gap-methodology-audit/">PhD Research Gap & Methodology Limitation Finder Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Find original PhD thesis topics and grant proposal angles by extracting unaddressed research gaps and methodological flaws from 10+ papers in NotebookLM.</p>
+      </div>
+      <a href="/research-prompts/research-gap-methodology-audit/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">research prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/research-prompts/10k-earnings-report-audit/">10-K Financial Statement & Earnings Call Red-Flag Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Analyze SEC 10-K filings, annual reports, and earnings call transcripts in NotebookLM to uncover accounting red flags, margin drivers, and management spin.</p>
+      </div>
+      <a href="/research-prompts/10k-earnings-report-audit/" style="margin-top:14px; font-weight:700;">Open Prompt &rarr;</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 NotePromptPin — Fast Copy-Paste Steering Prompts & Workflows for Gemini Notebook (NotebookLM). Not affiliated with Google LLC.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

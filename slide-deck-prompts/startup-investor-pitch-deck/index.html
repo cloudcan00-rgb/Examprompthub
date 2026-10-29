@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10-Slide Startup Pitch Deck Steering Prompt (NotebookLM PDF to PPT)</title>
+  <meta name="description" content="Transform your business plan, product memo, or whitepaper into a Sequoia & Y-Combinator style 10-slide investor pitch deck in NotebookLM Studio.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://notepromptpin.com/slide-deck-prompts/startup-investor-pitch-deck/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="10-Slide Startup Pitch Deck Steering Prompt (NotebookLM PDF to PPT)">
+  <meta property="og:description" content="Transform your business plan, product memo, or whitepaper into a Sequoia & Y-Combinator style 10-slide investor pitch deck in NotebookLM Studio.">
+  <meta property="og:url" content="https://notepromptpin.com/slide-deck-prompts/startup-investor-pitch-deck/">
+  <meta property="og:image" content="https://notepromptpin.com/assets/images/startup-investor-pitch-deck.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What if my uploaded business plan is missing TAM/SAM/SOM numbers?","acceptedAnswer":{"@type":"Answer","text":"Upload a market report PDF alongside your product memo so NotebookLM can extract real industry counts and calculate bottom-up market sizing accurately."}},{"@type":"Question","name":"Can I use this prompt to generate a customer sales deck instead of an investor deck?","acceptedAnswer":{"@type":"Answer","text":"Yes. Change the Target Audience input to 'Enterprise Buyers & VP of Operations' and the Focus input to 'ROI Payback Period, Security Compliance, and Case Studies'."}},{"@type":"Question","name":"How do I keep the pitch deck slides from having too much text?","acceptedAnswer":{"@type":"Answer","text":"This prompt forces metric cards, 3-step visual flows, and 2x2 grids so investors can scan every slide in under 5 seconds."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">NotePromptPin<span>.</span></a>
+    <nav class="nav-links"><a href="/exam-prompts/">Exam & Study Systems</a><a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a><a href="/infographic-prompts/">Infographic & Mind Maps</a><a href="/audio-video-prompts/">Audio & Video Overviews</a><a href="/research-prompts/">Deep Research & Work</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/slide-deck-prompts/">Slide Deck (PPT) Prompts</a> &rsaquo; 10-Slide Startup Pitch Deck Steering Prompt (NotebookLM PDF to PPT)</div>
+    <h1>10-Slide Startup Pitch Deck Steering Prompt (NotebookLM PDF to PPT)</h1>
+    <p class="lead">Transform your business plan, product memo, or whitepaper into a Sequoia & Y-Combinator style 10-slide investor pitch deck in NotebookLM Studio.</p>
+  </section>
+
+  <section class="customizer">
+    <strong>⚡ Live Prompt Customizer (Updates Variables Below Automatically)</strong>
+    <div class="customizer-grid">
+      <div>
+        <label>1. Your Topic / Chapter</label>
+        <input type="text" id="varTopic" value="B2B AI Workflow SaaS Seed/Series A Raise" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>2. Target Audience / Exam Level</label>
+        <input type="text" id="varLevel" value="Venture Capital Partners & Angel Investors" oninput="updatePromptVariables()">
+      </div>
+      <div>
+        <label>3. Specific Output Focus</label>
+        <input type="text" id="varFocus" value="Problem-Solution Split, Market Sizing (TAM/SAM/SOM), Traction Metrics, and Defensible Moat" oninput="updatePromptVariables()">
+      </div>
+    </div>
+  </section>
+
+  <textarea id="rawPromptTemplate" style="display:none">Transform the uploaded documents into a high-conviction 10-Slide Venture Capital Pitch Deck (Sequoia / Y-Combinator framework) for [TOPIC], tailored for [LEVEL] with emphasis on [FOCUS].
+
+Enforce this exact 10-Slide Narrative Arc and Visual Layout:
+
+- Slide 1 (The 10-Word Hook): Company value proposition, category definition, and primary traction headline.
+- Slide 2 (The Hair-on-Fire Problem): Quantify the exact time/money wasted by the target customer today using a stark Red/Gray visual split.
+- Slide 3 (The 10x Solution): Show the before-and-after workflow transformation in 3 visual steps.
+- Slide 4 (Why Now): Technological, regulatory, or market inflection point making this possible today.
+- Slide 5 (Traction & Unit Economics): Highlight ARR, MoM growth, retention/LTV:CAC, or pilot results in oversized metric cards.
+- Slide 6 (Market Size - Bottom-Up TAM/SAM/SOM): Calculate addressable market from real customer pricing, not vague top-down estimates.
+- Slide 7 (Competitive Matrix): 2x2 quadrant plot showing our unfair architectural moat.
+- Slide 8 (Business Model & Pricing Tiers): Clear revenue mechanics and expansion path.
+- Slide 9 (Go-To-Market & Distribution): Customer acquisition engine.
+- Slide 10 (Roadmap & Milestone Execution): Exactly what the next 18 months of capital unlocks.</textarea>
+
+  <section class="prompt-box">
+    <div class="prompt-header">
+      <span class="tag">1-Click Steering Prompt</span>
+      <button id="copyBtn" class="copy-btn" onclick="copySteeringPrompt()">Copy Steering Prompt</button>
+    </div>
+    <pre id="promptDisplay" class="prompt-content"></pre>
+  </section>
+
+  <section class="preview-img-box">
+    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:10px;">📸 Visual Output Preview (Save your 1200x675px screenshot as <code>/assets/images/startup-investor-pitch-deck.webp</code>)</p>
+    <img src="/assets/images/startup-investor-pitch-deck.webp" alt="10-Slide Startup Pitch Deck Steering Prompt (NotebookLM PDF to PPT) Output Preview" width="1200" height="675" loading="eager" onerror="this.style.display='none'">
+  </section>
+
+  <h2 style="margin-top:32px;">Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>Studio -> Slide Deck (Presentation)</td></tr>
+    <tr><th>Best Source Files</th><td>Startup business plan, product roadmap, traction metrics sheet, or founder memo</td></tr>
+    <tr><th>Compatible Tools</th><td>Google NotebookLM (Gemini Notebook), Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2>Sample Output Preview (Information Gain Benchmark)</h2>
+  <div class="sample-output">[Slide 2: Problem vs Slide 3: Solution Split]
+• OLD WORKFLOW (Manual): 14 hours/week reconciling PDF invoices across 4 ERPs -> 6.2% error rate.
+• NEW WORKFLOW (Autonomous): 90-second zero-touch ingestion -> 99.8% accuracy, saving $84,000/yr per enterprise seat.
+
+[Slide 6: Bottom-Up Market Math]
+• 42,000 mid-market logistics firms × $18,000 ACV = $756M Immediate Serviceable Obtainable Market (SOM).</div>
+
+  <h2 style="margin:32px 0 16px;">Frequently Asked Questions</h2>
+  <div class="faq-item"><h3>What if my uploaded business plan is missing TAM/SAM/SOM numbers?</h3><p style="color:var(--muted)">Upload a market report PDF alongside your product memo so NotebookLM can extract real industry counts and calculate bottom-up market sizing accurately.</p></div><div class="faq-item"><h3>Can I use this prompt to generate a customer sales deck instead of an investor deck?</h3><p style="color:var(--muted)">Yes. Change the Target Audience input to 'Enterprise Buyers & VP of Operations' and the Focus input to 'ROI Payback Period, Security Compliance, and Case Studies'.</p></div><div class="faq-item"><h3>How do I keep the pitch deck slides from having too much text?</h3><p style="color:var(--muted)">This prompt forces metric cards, 3-step visual flows, and 2x2 grids so investors can scan every slide in under 5 seconds.</p></div>
+
+  <h2 style="margin-top:40px;">Related Steering Prompts & Workflows</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Copy-paste NotebookLM steering prompt for UPSC CSE Polity (Laxmikanth). Generate statement-based Prelims MCQs, Articles cheat sheets, and debate podcasts.</p>
+      </div>
+      <a href="/exam-prompts/upsc-polity-laxmikanth/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Extract every line-by-line NCERT Biology trap, scientist name, year, and diagram label for NEET UG using this copy-paste NotebookLM study prompt.</p>
+      </div>
+      <a href="/exam-prompts/neet-biology-ncert-recall/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div><div class="card">
+      <div>
+        <span class="tag">exam prompts</span>
+        <h3 style="font-size:1.1rem; margin-bottom:8px;"><a href="/exam-prompts/usmle-clinical-vignette/">USMLE Step 1 & 2 Clinical Vignette & Differential Diagnosis Prompt (NotebookLM)</a></h3>
+        <p style="color:var(--muted); font-size:0.9rem;">Convert medical lecture PDFs and pathology notes into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and audio rounds.</p>
+      </div>
+      <a href="/exam-prompts/usmle-clinical-vignette/" style="margin-top:14px; font-weight:700; display:inline-block;">Get Prompt &rarr;</a>
+    </div>
+  </div>
+</main>
+
+<div id="copyToast" class="toast">
+  <strong>✓ Prompt Copied!</strong>
+  <p style="font-size:0.88rem; color:var(--muted); margin:6px 0 10px;">Want the next workflow in this series?</p>
+  <a href="/exam-prompts/upsc-polity-laxmikanth/" style="font-weight:700;">Try: UPSC Polity AI Revision, Audio Podcast & MCQ Prompt (NotebookLM & Gemini) &rarr;</a>
+</div>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 NotePromptPin — Fast Copy-Paste Steering Prompts & Workflows for Gemini Notebook (NotebookLM). Not affiliated with Google LLC.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>
