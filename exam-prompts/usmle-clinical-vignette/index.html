@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>USMLE Step 1 & 2 CK Clinical Vignette & Differential Diagnosis Prompt</title>
+  <meta name="description" content="Convert medical lecture PDFs into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and pathology audio rounds.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://examprompthub.com/exam-prompts/usmle-clinical-vignette/">
+  <meta property="og:title" content="USMLE Step 1 & 2 CK Clinical Vignette & Differential Diagnosis Prompt">
+  <meta property="og:description" content="Convert medical lecture PDFs into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and pathology audio rounds.">
+  <meta property="og:image" content="https://examprompthub.com/assets/images/usmle-clinical-vignette.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/global.css">
+  <link rel="stylesheet" href="/assets/prompt-page.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why specify 'Two-Step Vignettes' in the USMLE prompt?","acceptedAnswer":{"@type":"Answer","text":"Modern USMLE Step 1 and Step 2 CK questions rarely ask 'What is the diagnosis?' directly. They describe a patient and ask for the mechanism of action of the treatment or the expected histopathology, requiring two mental leaps."}},{"@type":"Question","name":"Can I upload my UWorld or university lecture slide PDFs into NotebookLM?","acceptedAnswer":{"@type":"Answer","text":"Yes, uploading your university organ-system syllabus PDFs and personal missed-question notes allows you to synthesize custom discriminator tables instantly."}},{"@type":"Question","name":"How do I use the Morning Report Audio feature for medical school?","acceptedAnswer":{"@type":"Answer","text":"Paste Section 4 into Studio -> Audio Overview -> Customize to hear the AI hosts run a clinical morning report on your uploaded pathology notes while you commute to rotations."}},{"@type":"Question","name":"Does NotebookLM support complex medical terminology?","acceptedAnswer":{"@type":"Answer","text":"Yes, Google's Gemini 1.5 Pro backend is highly proficient in medical terminology, anatomy, and pharmacology, ensuring accurate extraction of clinical buzzwords."}}]}</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PSW1MY7HB4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PSW1MY7HB4');
+  </script>
+</head>
+<body onload="updateWorkbench()">
+<header class="site-header">
+  <div class="nav-c-top">
+    <a href="/" class="brand-logo"><span class="brand-icon">📚</span><span>ExamPromptHub</span></a>
+    <div style="display:flex; gap:14px; align-items:center;">
+      <span class="nav-tagline">Editorial NotebookLM & Gemini Study Directory</span>
+      <button class="theme-btn" onclick="toggleTheme()"><span id="themeIcon">🌙</span> <span id="themeText">Dark Mode</span></button>
+    </div>
+  </div>
+  <div class="nav-c-sub-wrap">
+    <nav class="nav-c-sub">
+      <a href="/exam-prompts/" class="pill pill-exam">🎓 Exam & Study Systems (4)</a>
+      <a href="/slide-deck-prompts/" class="pill pill-slide">📊 Slide Deck (PPT) Prompts (4)</a>
+      <a href="/infographic-prompts/" class="pill pill-info">🧠 Infographic & Mind Maps (4)</a>
+      <a href="/audio-video-prompts/" class="pill pill-audio">🎧 Audio & Video Overviews (4)</a>
+      <a href="/research-prompts/" class="pill pill-res">🔬 Deep Research & Work (4)</a>
+    </nav>
+  </div>
+</header>
+<div id="global-top-slot" class="global-slot"></div>
+<main class="container">
+  <section class="prompt-header">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/exam-prompts/">Exam & Study Systems</a> &rsaquo; USMLE Step 1 & 2 CK Clinical Vignette & Differential Diagnosis Prompt</div>
+    <span class="pill pill-exam" style="margin-bottom:8px;">🎓 Exam & Study Systems</span>
+    <h1>USMLE Step 1 & 2 CK Clinical Vignette & Differential Diagnosis Prompt</h1>
+    <p>Convert medical lecture PDFs into NBME-style USMLE Step 1 and Step 2 CK clinical vignettes, differential tables, and pathology audio rounds.</p>
+    <div class="trust-strip">
+      <span class="trust-badge">✓ Tested on NotebookLM</span>
+      <span class="trust-badge">⚡ 1-Click Variable Customizer</span>
+      <span class="trust-badge">📄 100% Source-Grounded</span>
+    </div>
+  </section>
+
+  <div class="pbox-b">
+    <div class="pbox-b-side">
+      <div class="step-field">
+        <div class="step-label-row"><span class="step-num">Step 1</span><span class="step-title">Your Chapter / Topic</span></div>
+        <input type="text" id="wbTopic" value="Renal Pathology & Glomerular Diseases" oninput="updateWorkbench()">
+      </div>
+      <div class="step-field">
+        <div class="step-label-row"><span class="step-num">Step 2</span><span class="step-title">Target Exam / Level</span></div>
+        <input type="text" id="wbLevel" value="USMLE Step 1 & Step 2 CK Candidate" oninput="updateWorkbench()">
+      </div>
+      <div class="step-field">
+        <div class="step-label-row"><span class="step-num">Step 3</span><span class="step-title">Special Focus</span></div>
+        <input type="text" id="wbFocus" value="NBME 2-Step Vignettes, Histopathology Buzzwords, and Next Best Step" oninput="updateWorkbench()">
+      </div>
+      <button class="btn-copy-lg" id="btnCopyLg" onclick="copyPrompt('btnCopyLg', 'wbPromptDisplay')">📋 Copy Steering Prompt</button>
+    </div>
+
+    <div class="pbox-b-main">
+      <div class="pbox-main-top">
+        <span class="pill pill-info">⚡ Live Prompt Preview</span>
+        <button class="btn-copy-sm" id="btnCopySm" onclick="copyPrompt('btnCopySm', 'wbPromptDisplay')">📋 Copy Prompt</button>
+      </div>
+      <textarea id="rawPromptData" style="display:none;">Act as an NBME Medical Board Item Writer and Attending Physician. Using only the uploaded medical sources on [TOPIC] for a [LEVEL], emphasize [FOCUS].<br><br>Execute this 4-Part Clinical Mastery Protocol:<br><br><strong>1. DIFFERENTIAL DIAGNOSIS DISCRIMINATOR TABLE:</strong><br>Create a high-yield Markdown table with columns: [Condition] | [Classic Patient Presentation] | [Gold-Standard Diagnostic / Biopsy Finding] | [Pathophysiology / Mechanism] | [First-Line Treatment & Contraindication].<br><br><strong>2. 5 NBME-STYLE TWO-STEP CLINICAL VIGNETTES:</strong><br>Write 5 realistic patient cases (including age, vitals, lab panels, and physical exam findings). Do NOT ask for the diagnosis directly—ask for the underlying mechanism of the drug of choice, the microscopic finding expected on biopsy, or the next best step in management. Provide explanations for why each distractor (A–E) is ruled out.<br><br><strong>3. PHARMACOLOGY MECHANISM & ADVERSE EFFECT LINKER:</strong><br>Map every therapeutic agent mentioned in the source to its exact molecular target and signature toxicity.<br><br>4. MORNING REPORT AUDIO ROUND (For Audio Overview):<br>Host A presents the patient case vitals and labs; Host B systematically walks through the differential diagnosis and explains the pathophysiology aloud.</textarea>
+      <div class="prompt-body-text" id="wbPromptDisplay"></div>
+      <div class="where-to-paste-bar">
+        <span>📍 <strong>Where to Paste:</strong> NotebookLM Chat + Audio Overview (Morning Report)</span>
+      </div>
+      <div class="ai-launch-bar">
+        <span class="ai-launch-label">🚀 Ready to Create? Paste into:</span>
+        <div class="ai-launch-btns">
+          <a href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer" class="btn-launch-ai" data-ai="NotebookLM">📓 Open NotebookLM</a>
+          <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="btn-launch-ai" data-ai="Gemini">✨ Open Gemini</a>
+          <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer" class="btn-launch-ai" data-ai="Claude">🎭 Open Claude</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="global-mid-slot" class="global-slot"></div>
+
+  <section class="preview-showcase">
+    <h2>📸 Visual Output Example</h2>
+    <p style="color:var(--muted);">Real output structure generated by NotebookLM using this steering prompt.</p>
+    <img src="/assets/images/usmle-clinical-vignette.webp" alt="USMLE Step 1 & 2 CK Clinical Vignette & Differential Diagnosis Prompt visual preview" width="1200" height="675" onerror="this.style.display='none'">
+  </section>
+
+  <h2>📋 Sample Structured Output Benchmark</h2>
+  <pre class="sample-output-box">### Differential Diagnosis Discriminator Table
+| Condition | Light Microscopy | Immunofluorescence | Electron Microscopy |
+| :--- | :--- | :--- | :--- |
+| **Post-Streptococcal GN** | Hypercellular, Neutrophils | Granular ('Starry Sky' IgG/C3) | Subepithelial Humps |
+| **Membranous Nephropathy** | Diffuse Capillary Thickening | Granular IgG & C3 | 'Spike and Dome' Appearance |
+
+### NBME Vignette Distractor Rule-Out
+*   **Choice B (Minimal Change Disease)** is incorrect. While it causes nephrotic syndrome in children, it is ruled out here because the patient presents with hematuria, RBC casts, and low C3 complement levels following pharyngitis (pointing to PSGN).</pre>
+
+  <h2>⚙️ Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>NotebookLM Chat + Audio Overview (Morning Report)</td></tr>
+    <tr><th>Best Source Files</th><td>Pathology/Pharmacology lecture PDFs, clinical guidelines, or First Aid notes</td></tr>
+    <tr><th>Compatible AI Workspaces</th><td>Google NotebookLM, Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2 style="margin:36px 0 16px;">❓ Frequently Asked Questions</h2>
+  <details class="faq-accordion" open>
+    <summary>Why specify 'Two-Step Vignettes' in the USMLE prompt?</summary>
+    <div class="faq-answer">Modern USMLE Step 1 and Step 2 CK questions rarely ask 'What is the diagnosis?' directly. They describe a patient and ask for the mechanism of action of the treatment or the expected histopathology, requiring two mental leaps.</div>
+  </details>
+  <details class="faq-accordion" >
+    <summary>Can I upload my UWorld or university lecture slide PDFs into NotebookLM?</summary>
+    <div class="faq-answer">Yes, uploading your university organ-system syllabus PDFs and personal missed-question notes allows you to synthesize custom discriminator tables instantly.</div>
+  </details>
+  <details class="faq-accordion" >
+    <summary>How do I use the Morning Report Audio feature for medical school?</summary>
+    <div class="faq-answer">Paste Section 4 into Studio -> Audio Overview -> Customize to hear the AI hosts run a clinical morning report on your uploaded pathology notes while you commute to rotations.</div>
+  </details>
+  <details class="faq-accordion" >
+    <summary>Does NotebookLM support complex medical terminology?</summary>
+    <div class="faq-answer">Yes, Google's Gemini 1.5 Pro backend is highly proficient in medical terminology, anatomy, and pharmacology, ensuring accurate extraction of clinical buzzwords.</div>
+  </details>
+
+  <h2 style="margin:44px 0 18px;">🔗 Related Exam & Study Systems Workflows</h2>
+  <div class="cards-grid-3b"><article class="card-b" data-cat="exam" data-title="upsc ias prelims polity revision, audio podcast & mcq prompt (notebooklm)">
+      <div class="card-b-thumb">
+        <div class="thumb-overlay-badge"><span class="pill pill-exam">🎓 Exam Prep</span></div>
+        <img src="/assets/images/upsc-polity-laxmikanth.webp" alt="UPSC IAS Prelims Polity Revision, Audio Podcast & MCQ Prompt (NotebookLM)" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="card-b-body">
+        <div>
+          <h3><a href="/exam-prompts/upsc-polity-laxmikanth/">UPSC IAS Prelims Polity Revision, Audio Podcast & MCQ Prompt (NotebookLM)</a></h3>
+          <p>Copy-paste this NotebookLM steering prompt for UPSC CSE Polity. Generate statement-based IAS Prelims MCQs, Constitutional Article cheat sheets, and debate podcasts.</p>
+        </div>
+        <div class="card-b-foot">
+          <a href="/exam-prompts/upsc-polity-laxmikanth/" class="btn-copy-sm">📋 Get Prompt</a>
+          <a href="/exam-prompts/upsc-polity-laxmikanth/" class="btn-open-sm">Customize &rarr;</a>
+        </div>
+      </div>
+    </article>
+<article class="card-b" data-cat="exam" data-title="neet biology ncert active recall, flashcard & diagram ai prompt">
+      <div class="card-b-thumb">
+        <div class="thumb-overlay-badge"><span class="pill pill-exam">🎓 Exam Prep</span></div>
+        <img src="/assets/images/neet-biology-ncert-recall.webp" alt="NEET Biology NCERT Active Recall, Flashcard & Diagram AI Prompt" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="card-b-body">
+        <div>
+          <h3><a href="/exam-prompts/neet-biology-ncert-recall/">NEET Biology NCERT Active Recall, Flashcard & Diagram AI Prompt</a></h3>
+          <p>Extract every line-by-line NCERT Biology trap, botanical name, and diagram label for NEET UG using this copy-paste NotebookLM AI study prompt.</p>
+        </div>
+        <div class="card-b-foot">
+          <a href="/exam-prompts/neet-biology-ncert-recall/" class="btn-copy-sm">📋 Get Prompt</a>
+          <a href="/exam-prompts/neet-biology-ncert-recall/" class="btn-open-sm">Customize &rarr;</a>
+        </div>
+      </div>
+    </article>
+<article class="card-b" data-cat="exam" data-title="faang system design & leetcode dsa ai breakdown prompt">
+      <div class="card-b-thumb">
+        <div class="thumb-overlay-badge"><span class="pill pill-exam">🎓 Exam Prep</span></div>
+        <img src="/assets/images/leetcode-system-design-prep.webp" alt="FAANG System Design & LeetCode DSA AI Breakdown Prompt" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="card-b-body">
+        <div>
+          <h3><a href="/exam-prompts/leetcode-system-design-prep/">FAANG System Design & LeetCode DSA AI Breakdown Prompt</a></h3>
+          <p>Master Software Engineering Interviews. Turn engineering whitepapers and tech docs into architecture trade-off matrices in NotebookLM.</p>
+        </div>
+        <div class="card-b-foot">
+          <a href="/exam-prompts/leetcode-system-design-prep/" class="btn-copy-sm">📋 Get Prompt</a>
+          <a href="/exam-prompts/leetcode-system-design-prep/" class="btn-open-sm">Customize &rarr;</a>
+        </div>
+      </div>
+    </article></div>
+
+  <div id="global-bottom-slot" class="global-slot"></div>
+</main>
+<footer>
+  <div class="container">
+    <p>&copy; 2026 <strong>ExamPromptHub</strong> — Source-Grounded Steering Prompts for Google NotebookLM, Gemini & Claude.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/global-inject.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One-Page Exam Cheat Sheet & Formula Infographic Prompt</title>
+  <meta name="description" content="Generate a high-density, single-page exam revision cheat sheet infographic from your textbook PDFs using NotebookLM Studio.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://examprompthub.com/infographic-prompts/one-page-exam-cheat-sheet/">
+  <meta property="og:title" content="One-Page Exam Cheat Sheet & Formula Infographic Prompt">
+  <meta property="og:description" content="Generate a high-density, single-page exam revision cheat sheet infographic from your textbook PDFs using NotebookLM Studio.">
+  <meta property="og:image" content="https://examprompthub.com/assets/images/one-page-exam-cheat-sheet.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/global.css">
+  <link rel="stylesheet" href="/assets/prompt-page.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does a 5-zone prompt work better for NotebookLM Infographics?","acceptedAnswer":{"@type":"Answer","text":"Without spatial zone instructions, AI infographic generators scatter text randomly. Specifying Top, Left, Center, Right, and Bottom zones forces a clean, readable poster hierarchy."}},{"@type":"Question","name":"How many pages of notes should I select before generating the infographic?","acceptedAnswer":{"@type":"Answer","text":"Deselect unrelated sources in your left panel and keep only 1 specific chapter or lecture checked so the cheat sheet stays hyper-focused and legible."}},{"@type":"Question","name":"Can I print this cheat sheet for offline exam revision?","acceptedAnswer":{"@type":"Answer","text":"Yes, the structured high-contrast layout is designed to be saved as a single image or PDF page for tablet annotation (like GoodNotes) and physical printing."}},{"@type":"Question","name":"Does this work for non-math subjects like History or Law?","acceptedAnswer":{"@type":"Answer","text":"Yes, simply swap the 'Formula Vault' for a 'Timeline of Events' or 'Case Law Precedents' to generate a perfect humanities cheat sheet."}}]}</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PSW1MY7HB4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PSW1MY7HB4');
+  </script>
+</head>
+<body onload="updateWorkbench()">
+<header class="site-header">
+  <div class="nav-c-top">
+    <a href="/" class="brand-logo"><span class="brand-icon">📚</span><span>ExamPromptHub</span></a>
+    <div style="display:flex; gap:14px; align-items:center;">
+      <span class="nav-tagline">Editorial NotebookLM & Gemini Study Directory</span>
+      <button class="theme-btn" onclick="toggleTheme()"><span id="themeIcon">🌙</span> <span id="themeText">Dark Mode</span></button>
+    </div>
+  </div>
+  <div class="nav-c-sub-wrap">
+    <nav class="nav-c-sub">
+      <a href="/exam-prompts/" class="pill pill-exam">🎓 Exam & Study Systems (4)</a>
+      <a href="/slide-deck-prompts/" class="pill pill-slide">📊 Slide Deck (PPT) Prompts (4)</a>
+      <a href="/infographic-prompts/" class="pill pill-info">🧠 Infographic & Mind Maps (4)</a>
+      <a href="/audio-video-prompts/" class="pill pill-audio">🎧 Audio & Video Overviews (4)</a>
+      <a href="/research-prompts/" class="pill pill-res">🔬 Deep Research & Work (4)</a>
+    </nav>
+  </div>
+</header>
+<div id="global-top-slot" class="global-slot"></div>
+<main class="container">
+  <section class="prompt-header">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/infographic-prompts/">Infographic & Mind Maps</a> &rsaquo; One-Page Exam Cheat Sheet & Formula Infographic Prompt</div>
+    <span class="pill pill-info" style="margin-bottom:8px;">🧠 Infographic & Mind Maps</span>
+    <h1>One-Page Exam Cheat Sheet & Formula Infographic Prompt</h1>
+    <p>Generate a high-density, single-page exam revision cheat sheet infographic from your textbook PDFs using NotebookLM Studio.</p>
+    <div class="trust-strip">
+      <span class="trust-badge">✓ Tested on NotebookLM</span>
+      <span class="trust-badge">⚡ 1-Click Variable Customizer</span>
+      <span class="trust-badge">📄 100% Source-Grounded</span>
+    </div>
+  </section>
+
+  <div class="pbox-b">
+    <div class="pbox-b-side">
+      <div class="step-field">
+        <div class="step-label-row"><span class="step-num">Step 1</span><span class="step-title">Your Chapter / Topic</span></div>
+        <input type="text" id="wbTopic" value="Thermodynamics Laws & Equations" oninput="updateWorkbench()">
+      </div>
+      <div class="step-field">
+        <div class="step-label-row"><span class="step-num">Step 2</span><span class="step-title">Target Exam / Level</span></div>
+        <input type="text" id="wbLevel" value="Last-Minute Exam Revision Students" oninput="updateWorkbench()">
+      </div>
+      <div class="step-field">
+        <div class="step-label-row"><span class="step-num">Step 3</span><span class="step-title">Special Focus</span></div>
+        <input type="text" id="wbFocus" value="Formulas, Definitions, Common Pitfalls, and Mnemonics" oninput="updateWorkbench()">
+      </div>
+      <button class="btn-copy-lg" id="btnCopyLg" onclick="copyPrompt('btnCopyLg', 'wbPromptDisplay')">📋 Copy Steering Prompt</button>
+    </div>
+
+    <div class="pbox-b-main">
+      <div class="pbox-main-top">
+        <span class="pill pill-info">⚡ Live Prompt Preview</span>
+        <button class="btn-copy-sm" id="btnCopySm" onclick="copyPrompt('btnCopySm', 'wbPromptDisplay')">📋 Copy Prompt</button>
+      </div>
+      <textarea id="rawPromptData" style="display:none;">Generate a high-density, single-page Exam Revision Cheat Sheet Infographic on [TOPIC] designed for [LEVEL], focusing heavily on [FOCUS].<br><br>Organize the visual canvas into 5 distinct, scannable zones:<br><br>1. TOP BANNER (Core Concept in 1 Sentence):<br>Define [TOPIC] in one plain-English sentence alongside the 3 most critical rules or principles.<br><br>2. LEFT COLUMN (Formula / Rule Vault):<br>Group all equations, statutory sections, or core definitions inside boxed callouts, explicitly labeling every variable and unit.<br><br>3. CENTER ZONE (Visual Process / Decision Tree):<br>Map the step-by-step problem-solving flow ('If X is given -&gt; Apply Formula Y -&gt; Check Boundary Condition Z').<br><br>4. RIGHT COLUMN (Red-Flag Exam Traps):<br>List the top 4 mistakes students make on exams (e.g., sign conventions, unit mismatches, or exception clauses) marked with warning badges.<br><br>5. BOTTOM STRIP (Memory Mnemonic):<br>Create a memorable acronym or visual association hook to lock in the sequence during exam pressure.</textarea>
+      <div class="prompt-body-text" id="wbPromptDisplay"></div>
+      <div class="where-to-paste-bar">
+        <span>📍 <strong>Where to Paste:</strong> Studio -> Infographic / Visual Summary</span>
+      </div>
+      <div class="ai-launch-bar">
+        <span class="ai-launch-label">🚀 Ready to Create? Paste into:</span>
+        <div class="ai-launch-btns">
+          <a href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer" class="btn-launch-ai" data-ai="NotebookLM">📓 Open NotebookLM</a>
+          <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="btn-launch-ai" data-ai="Gemini">✨ Open Gemini</a>
+          <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer" class="btn-launch-ai" data-ai="Claude">🎭 Open Claude</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="global-mid-slot" class="global-slot"></div>
+
+  <section class="preview-showcase">
+    <h2>📸 Visual Output Example</h2>
+    <p style="color:var(--muted);">Real output structure generated by NotebookLM using this steering prompt.</p>
+    <img src="/assets/images/one-page-exam-cheat-sheet.webp" alt="One-Page Exam Cheat Sheet & Formula Infographic Prompt visual preview" width="1200" height="675" onerror="this.style.display='none'">
+  </section>
+
+  <h2>📋 Sample Structured Output Benchmark</h2>
+  <pre class="sample-output-box">### 📐 [Zone 2: Formula Vault]
+*   `ΔU = Q - W`
+*   **Sign Convention:** `+W` when work is done BY system; `-W` when work is done ON system.
+
+### 🔄 [Zone 3: Decision Tree]
+*   Isothermal (`ΔT=0`) -> `ΔU=0` -> `Q=W`
+*   Adiabatic (`Q=0`) -> `ΔU=-W`
+*   Isochoric (`ΔV=0`) -> `W=0` -> `ΔU=Q`
+
+### 🚨 [Zone 4: Exam Trap Red-Flag]
+Never forget to convert Celsius to Kelvin (`K = °C + 273.15`) before applying the Ideal Gas Law in work ratios.</pre>
+
+  <h2>⚙️ Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>Studio -> Infographic / Visual Summary</td></tr>
+    <tr><th>Best Source Files</th><td>1 Textbook Chapter PDF, Lecture Slides, or Formula/Statute Notes</td></tr>
+    <tr><th>Compatible AI Workspaces</th><td>Google NotebookLM, Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2 style="margin:36px 0 16px;">❓ Frequently Asked Questions</h2>
+  <details class="faq-accordion" open>
+    <summary>Why does a 5-zone prompt work better for NotebookLM Infographics?</summary>
+    <div class="faq-answer">Without spatial zone instructions, AI infographic generators scatter text randomly. Specifying Top, Left, Center, Right, and Bottom zones forces a clean, readable poster hierarchy.</div>
+  </details>
+  <details class="faq-accordion" >
+    <summary>How many pages of notes should I select before generating the infographic?</summary>
+    <div class="faq-answer">Deselect unrelated sources in your left panel and keep only 1 specific chapter or lecture checked so the cheat sheet stays hyper-focused and legible.</div>
+  </details>
+  <details class="faq-accordion" >
+    <summary>Can I print this cheat sheet for offline exam revision?</summary>
+    <div class="faq-answer">Yes, the structured high-contrast layout is designed to be saved as a single image or PDF page for tablet annotation (like GoodNotes) and physical printing.</div>
+  </details>
+  <details class="faq-accordion" >
+    <summary>Does this work for non-math subjects like History or Law?</summary>
+    <div class="faq-answer">Yes, simply swap the 'Formula Vault' for a 'Timeline of Events' or 'Case Law Precedents' to generate a perfect humanities cheat sheet.</div>
+  </details>
+
+  <h2 style="margin:44px 0 18px;">🔗 Related Infographic & Mind Maps Workflows</h2>
+  <div class="cards-grid-3b"><article class="card-b" data-cat="infographic" data-title="manga & comic strip visual explainer infographic ai prompt">
+      <div class="card-b-thumb">
+        <div class="thumb-overlay-badge"><span class="pill pill-info">🧠 Infographics</span></div>
+        <img src="/assets/images/manga-comic-explainer.webp" alt="Manga & Comic Strip Visual Explainer Infographic AI Prompt" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="card-b-body">
+        <div>
+          <h3><a href="/infographic-prompts/manga-comic-explainer/">Manga & Comic Strip Visual Explainer Infographic AI Prompt</a></h3>
+          <p>Turn boring history chapters, science concepts, or legal cases into an illustrated Japanese Manga / Comic Strip infographic inside NotebookLM Studio.</p>
+        </div>
+        <div class="card-b-foot">
+          <a href="/infographic-prompts/manga-comic-explainer/" class="btn-copy-sm">📋 Get Prompt</a>
+          <a href="/infographic-prompts/manga-comic-explainer/" class="btn-open-sm">Customize &rarr;</a>
+        </div>
+      </div>
+    </article>
+<article class="card-b" data-cat="infographic" data-title="step-by-step process flowchart & historical timeline ai prompt">
+      <div class="card-b-thumb">
+        <div class="thumb-overlay-badge"><span class="pill pill-info">🧠 Infographics</span></div>
+        <img src="/assets/images/process-flowchart-timeline.webp" alt="Step-by-Step Process Flowchart & Historical Timeline AI Prompt" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="card-b-body">
+        <div>
+          <h3><a href="/infographic-prompts/process-flowchart-timeline/">Step-by-Step Process Flowchart & Historical Timeline AI Prompt</a></h3>
+          <p>Convert dense Standard Operating Procedures (SOPs) or historical eras into a clean chronological timeline and cause-and-effect flowchart in NotebookLM.</p>
+        </div>
+        <div class="card-b-foot">
+          <a href="/infographic-prompts/process-flowchart-timeline/" class="btn-copy-sm">📋 Get Prompt</a>
+          <a href="/infographic-prompts/process-flowchart-timeline/" class="btn-open-sm">Customize &rarr;</a>
+        </div>
+      </div>
+    </article>
+<article class="card-b" data-cat="infographic" data-title="complete syllabus knowledge graph & mind map ai prompt">
+      <div class="card-b-thumb">
+        <div class="thumb-overlay-badge"><span class="pill pill-info">🧠 Infographics</span></div>
+        <img src="/assets/images/syllabus-mind-map-tree.webp" alt="Complete Syllabus Knowledge Graph & Mind Map AI Prompt" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="card-b-body">
+        <div>
+          <h3><a href="/infographic-prompts/syllabus-mind-map-tree/">Complete Syllabus Knowledge Graph & Mind Map AI Prompt</a></h3>
+          <p>Generate a multi-level hierarchical concept tree and syllabus mind map from your textbooks and PDFs using NotebookLM's Mind Map Studio.</p>
+        </div>
+        <div class="card-b-foot">
+          <a href="/infographic-prompts/syllabus-mind-map-tree/" class="btn-copy-sm">📋 Get Prompt</a>
+          <a href="/infographic-prompts/syllabus-mind-map-tree/" class="btn-open-sm">Customize &rarr;</a>
+        </div>
+      </div>
+    </article></div>
+
+  <div id="global-bottom-slot" class="global-slot"></div>
+</main>
+<footer>
+  <div class="container">
+    <p>&copy; 2026 <strong>ExamPromptHub</strong> — Source-Grounded Steering Prompts for Google NotebookLM, Gemini & Claude.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/global-inject.js"></script>
+</body>
+</html>

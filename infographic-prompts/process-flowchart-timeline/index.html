@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Step-by-Step Process Flowchart & Historical Timeline AI Prompt</title>
+  <meta name="description" content="Convert dense Standard Operating Procedures (SOPs) or historical eras into a clean chronological timeline and cause-and-effect flowchart in NotebookLM.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://examprompthub.com/infographic-prompts/process-flowchart-timeline/">
+  <meta property="og:title" content="Step-by-Step Process Flowchart & Historical Timeline AI Prompt">
+  <meta property="og:description" content="Convert dense Standard Operating Procedures (SOPs) or historical eras into a clean chronological timeline and cause-and-effect flowchart in NotebookLM.">
+  <meta property="og:image" content="https://examprompthub.com/assets/images/process-flowchart-timeline.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/global.css">
+  <link rel="stylesheet" href="/assets/prompt-page.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is a Cause-and-Effect Timeline better than a normal list of dates?","acceptedAnswer":{"@type":"Answer","text":"Exams and real-world audits test *why* Event A caused Event B. Forcing the AI to draw a 'Causal Trigger -> Outcome' arrow between every node builds instant conceptual memory."}},{"@type":"Question","name":"Can I use this for medical treatment algorithms or coding workflows?","acceptedAnswer":{"@type":"Answer","text":"Yes. Change the Topic input to 'ACLS Cardiac Arrest Protocol' or 'OAuth 2.0 Authentication Handshake' to generate a branching technical decision tree."}},{"@type":"Question","name":"What if my uploaded PDF has 50+ dates?","acceptedAnswer":{"@type":"Answer","text":"Add a constraint in the Focus box saying 'Top 10 Major Inflection Points Only' so the visual infographic stays clean, scannable, and readable."}},{"@type":"Question","name":"Does NotebookLM support flowchart exports to Mermaid.js?","acceptedAnswer":{"@type":"Answer","text":"Yes! You can add a line to the prompt asking NotebookLM to output the flowchart as Mermaid.js code, which you can paste into Notion or GitHub to render a live diagram."}}]}</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PSW1MY7HB4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PSW1MY7HB4');
+  </script>
+</head>
+<body onload="updateWorkbench()">
+<header class="site-header">
+  <div class="nav-c-top">
+    <a href="/" class="brand-logo"><span class="brand-icon">📚</span><span>ExamPromptHub</span></a>
+    <div style="display:flex; gap:14px; align-items:center;">
+      <span class="nav-tagline">Editorial NotebookLM & Gemini Study Directory</span>
+      <button class="theme-btn" onclick="toggleTheme()"><span id="themeIcon">🌙</span> <span id="themeText">Dark Mode</span></button>
+    </div>
+  </div>
+  <div class="nav-c-sub-wrap">
+    <nav class="nav-c-sub">
+      <a href="/exam-prompts/" class="pill pill-exam">🎓 Exam & Study Systems (4)</a>
+      <a href="/slide-deck-prompts/" class="pill pill-slide">📊 Slide Deck (PPT) Prompts (4)</a>
+      <a href="/infographic-prompts/" class="pill pill-info">🧠 Infographic & Mind Maps (4)</a>
+      <a href="/audio-video-prompts/" class="pill pill-audio">🎧 Audio & Video Overviews (4)</a>
+      <a href="/research-prompts/" class="pill pill-res">🔬 Deep Research & Work (4)</a>
+    </nav>
+  </div>
+</header>
+<div id="global-top-slot" class="global-slot"></div>
+<main class="container">
+  <section class="prompt-header">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/infographic-prompts/">Infographic & Mind Maps</a> &rsaquo; Step-by-Step Process Flowchart & Historical Timeline AI Prompt</div>
+    <span class="pill pill-info" style="margin-bottom:8px;">🧠 Infographic & Mind Maps</span>
+    <h1>Step-by-Step Process Flowchart & Historical Timeline AI Prompt</h1>
+    <p>Convert dense Standard Operating Procedures (SOPs) or historical eras into a clean chronological timeline and cause-and-effect flowchart in NotebookLM.</p>
+    <div class="trust-strip">
+      <span class="trust-badge">✓ Tested on NotebookLM</span>
+      <span class="trust-badge">⚡ 1-Click Variable Customizer</span>
+      <span class="trust-badge">📄 100% Source-Grounded</span>
+    </div>
+  </section>
+
+  <div class="pbox-b">
+    <div class="pbox-b-side">
+      <div class="step-field">
+        <div class="step-label-row"><span class="step-num">Step 1</span><span class="step-title">Your Chapter / Topic</span></div>
+        <input type="text" id="wbTopic" value="Modern Indian History: 1905 Partition to 1947 Independence" oninput="updateWorkbench()">
+      </div>
+      <div class="step-field">
+        <div class="step-label-row"><span class="step-num">Step 2</span><span class="step-title">Target Exam / Level</span></div>
+        <input type="text" id="wbLevel" value="Competitive Exam Candidates & Project Managers" oninput="updateWorkbench()">
+      </div>
+      <div class="step-field">
+        <div class="step-label-row"><span class="step-num">Step 3</span><span class="step-title">Special Focus</span></div>
+        <input type="text" id="wbFocus" value="Chronological Cause-and-Effect Arrows, Key Dates, and Branching Turning Points" oninput="updateWorkbench()">
+      </div>
+      <button class="btn-copy-lg" id="btnCopyLg" onclick="copyPrompt('btnCopyLg', 'wbPromptDisplay')">📋 Copy Steering Prompt</button>
+    </div>
+
+    <div class="pbox-b-main">
+      <div class="pbox-main-top">
+        <span class="pill pill-info">⚡ Live Prompt Preview</span>
+        <button class="btn-copy-sm" id="btnCopySm" onclick="copyPrompt('btnCopySm', 'wbPromptDisplay')">📋 Copy Prompt</button>
+      </div>
+      <textarea id="rawPromptData" style="display:none;">Design a clean, high-precision Chronological Timeline & Cause-and-Effect Flowchart Infographic mapping [TOPIC] for [LEVEL], focusing on [FOCUS].<br><br>Follow these 4 Structural Layout Rules:<br><br><strong>1. S-CURVE SEQUENTIAL SPINE:</strong><br>Lay out the progression along a continuous S-curve or vertical spine with numbered milestone nodes (Node 1 -&gt; Node 2 -&gt; Node 3) so the eye follows the exact sequence without confusion.<br><br><strong>2. 3-PART NODE ANATOMY:</strong><br>Every milestone node must display:<br>- [Header Badge]: Exact Date, Stage Number, or Phase Name.<br>- [Core Event / Action]: 10-word factual summary of what happened.<br>- [Causal Trigger -&gt; Outcome]: Explain *why* this step triggered the next node.<br><br><strong>3. DECISION DIAMONDS & BRANCHING PATHS:</strong><br>Wherever the source document describes a conditional split, policy failure, or alternative pathway, draw a distinct YES/NO or CAUSE/EFFECT fork.<br><br><strong>4. COLOR-CODED THEMATIC LEGEND:</strong><br>Color-code nodes by category (e.g., Blue = Legislative/Policy, Amber = Conflict/Bottleneck, Green = Resolution/Output).</textarea>
+      <div class="prompt-body-text" id="wbPromptDisplay"></div>
+      <div class="where-to-paste-bar">
+        <span>📍 <strong>Where to Paste:</strong> Studio -> Infographic / Visual Summary</span>
+      </div>
+      <div class="ai-launch-bar">
+        <span class="ai-launch-label">🚀 Ready to Create? Paste into:</span>
+        <div class="ai-launch-btns">
+          <a href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer" class="btn-launch-ai" data-ai="NotebookLM">📓 Open NotebookLM</a>
+          <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="btn-launch-ai" data-ai="Gemini">✨ Open Gemini</a>
+          <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer" class="btn-launch-ai" data-ai="Claude">🎭 Open Claude</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="global-mid-slot" class="global-slot"></div>
+
+  <section class="preview-showcase">
+    <h2>📸 Visual Output Example</h2>
+    <p style="color:var(--muted);">Real output structure generated by NotebookLM using this steering prompt.</p>
+    <img src="/assets/images/process-flowchart-timeline.webp" alt="Step-by-Step Process Flowchart & Historical Timeline AI Prompt visual preview" width="1200" height="675" onerror="this.style.display='none'">
+  </section>
+
+  <h2>📋 Sample Structured Output Benchmark</h2>
+  <pre class="sample-output-box">### ⏳ Chronological Flowchart Node Output
+
+**[Node 1: Oct 1905] Partition of Bengal (Lord Curzon)**
+*   **Event:** Division of Bengal along religious lines to weaken nationalist momentum.
+*   **Causal Trigger:** Triggered the Swadeshi & Boycott Movement across India.
+
+**[Node 2: 1907 Surat Split] INC Divides**
+*   **Event:** Indian National Congress splits into Moderates and Extremists.
+*   **Causal Link:** Colonial Government exploits this division via a carrot-and-stick policy, weakening unified agitation.</pre>
+
+  <h2>⚙️ Recommended NotebookLM Studio Settings</h2>
+  <table class="setup-table">
+    <tr><th>Where to Paste</th><td>Studio -> Infographic / Visual Summary</td></tr>
+    <tr><th>Best Source Files</th><td>History textbooks, clinical protocols, engineering SOPs, or regulatory workflows</td></tr>
+    <tr><th>Compatible AI Workspaces</th><td>Google NotebookLM, Gemini 2.5 Pro, Claude Projects</td></tr>
+  </table>
+
+  <h2 style="margin:36px 0 16px;">❓ Frequently Asked Questions</h2>
+  <details class="faq-accordion" open>
+    <summary>How is a Cause-and-Effect Timeline better than a normal list of dates?</summary>
+    <div class="faq-answer">Exams and real-world audits test *why* Event A caused Event B. Forcing the AI to draw a 'Causal Trigger -> Outcome' arrow between every node builds instant conceptual memory.</div>
+  </details>
+  <details class="faq-accordion" >
+    <summary>Can I use this for medical treatment algorithms or coding workflows?</summary>
+    <div class="faq-answer">Yes. Change the Topic input to 'ACLS Cardiac Arrest Protocol' or 'OAuth 2.0 Authentication Handshake' to generate a branching technical decision tree.</div>
+  </details>
+  <details class="faq-accordion" >
+    <summary>What if my uploaded PDF has 50+ dates?</summary>
+    <div class="faq-answer">Add a constraint in the Focus box saying 'Top 10 Major Inflection Points Only' so the visual infographic stays clean, scannable, and readable.</div>
+  </details>
+  <details class="faq-accordion" >
+    <summary>Does NotebookLM support flowchart exports to Mermaid.js?</summary>
+    <div class="faq-answer">Yes! You can add a line to the prompt asking NotebookLM to output the flowchart as Mermaid.js code, which you can paste into Notion or GitHub to render a live diagram.</div>
+  </details>
+
+  <h2 style="margin:44px 0 18px;">🔗 Related Infographic & Mind Maps Workflows</h2>
+  <div class="cards-grid-3b"><article class="card-b" data-cat="infographic" data-title="one-page exam cheat sheet & formula infographic prompt">
+      <div class="card-b-thumb">
+        <div class="thumb-overlay-badge"><span class="pill pill-info">🧠 Infographics</span></div>
+        <img src="/assets/images/one-page-exam-cheat-sheet.webp" alt="One-Page Exam Cheat Sheet & Formula Infographic Prompt" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="card-b-body">
+        <div>
+          <h3><a href="/infographic-prompts/one-page-exam-cheat-sheet/">One-Page Exam Cheat Sheet & Formula Infographic Prompt</a></h3>
+          <p>Generate a high-density, single-page exam revision cheat sheet infographic from your textbook PDFs using NotebookLM Studio.</p>
+        </div>
+        <div class="card-b-foot">
+          <a href="/infographic-prompts/one-page-exam-cheat-sheet/" class="btn-copy-sm">📋 Get Prompt</a>
+          <a href="/infographic-prompts/one-page-exam-cheat-sheet/" class="btn-open-sm">Customize &rarr;</a>
+        </div>
+      </div>
+    </article>
+<article class="card-b" data-cat="infographic" data-title="manga & comic strip visual explainer infographic ai prompt">
+      <div class="card-b-thumb">
+        <div class="thumb-overlay-badge"><span class="pill pill-info">🧠 Infographics</span></div>
+        <img src="/assets/images/manga-comic-explainer.webp" alt="Manga & Comic Strip Visual Explainer Infographic AI Prompt" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="card-b-body">
+        <div>
+          <h3><a href="/infographic-prompts/manga-comic-explainer/">Manga & Comic Strip Visual Explainer Infographic AI Prompt</a></h3>
+          <p>Turn boring history chapters, science concepts, or legal cases into an illustrated Japanese Manga / Comic Strip infographic inside NotebookLM Studio.</p>
+        </div>
+        <div class="card-b-foot">
+          <a href="/infographic-prompts/manga-comic-explainer/" class="btn-copy-sm">📋 Get Prompt</a>
+          <a href="/infographic-prompts/manga-comic-explainer/" class="btn-open-sm">Customize &rarr;</a>
+        </div>
+      </div>
+    </article>
+<article class="card-b" data-cat="infographic" data-title="complete syllabus knowledge graph & mind map ai prompt">
+      <div class="card-b-thumb">
+        <div class="thumb-overlay-badge"><span class="pill pill-info">🧠 Infographics</span></div>
+        <img src="/assets/images/syllabus-mind-map-tree.webp" alt="Complete Syllabus Knowledge Graph & Mind Map AI Prompt" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="card-b-body">
+        <div>
+          <h3><a href="/infographic-prompts/syllabus-mind-map-tree/">Complete Syllabus Knowledge Graph & Mind Map AI Prompt</a></h3>
+          <p>Generate a multi-level hierarchical concept tree and syllabus mind map from your textbooks and PDFs using NotebookLM's Mind Map Studio.</p>
+        </div>
+        <div class="card-b-foot">
+          <a href="/infographic-prompts/syllabus-mind-map-tree/" class="btn-copy-sm">📋 Get Prompt</a>
+          <a href="/infographic-prompts/syllabus-mind-map-tree/" class="btn-open-sm">Customize &rarr;</a>
+        </div>
+      </div>
+    </article></div>
+
+  <div id="global-bottom-slot" class="global-slot"></div>
+</main>
+<footer>
+  <div class="container">
+    <p>&copy; 2026 <strong>ExamPromptHub</strong> — Source-Grounded Steering Prompts for Google NotebookLM, Gemini & Claude.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/global-inject.js"></script>
+</body>
+</html>

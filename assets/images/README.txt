@@ -1,0 +1,1 @@
+Place your 1200x675px .webp screenshots here named after each slug.
