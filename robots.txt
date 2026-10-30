@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://examprompthub.com/sitemap.xml
