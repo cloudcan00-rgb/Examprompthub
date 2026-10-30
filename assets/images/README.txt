@@ -1,1 +1,0 @@
-Drop your 1200x675px .webp screenshots here named after each page slug (e.g., bento-grid-dark-mode-slides.webp).
