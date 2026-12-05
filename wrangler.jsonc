@@ -1,8 +1,8 @@
-<CodeBlock language="json" editable={true}>{
-"name": "examprompthub",
-"compatibility_date": "2026-12-01",
-"assets": {
-"directory": "./production",
-"not_found_handling": "404-page"
+{
+  "name": "examprompthub",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
 }
-}</CodeBlock>
