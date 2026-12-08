@@ -1,0 +1,1 @@
+(()=>{let dark=false;try{const saved=localStorage.getItem('eph.theme.v1');dark=saved?saved==='dark':matchMedia('(prefers-color-scheme: dark)').matches}catch{dark=matchMedia('(prefers-color-scheme: dark)').matches}if(dark)document.documentElement.dataset.theme='dark';})();

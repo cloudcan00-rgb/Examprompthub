@@ -1,0 +1,30 @@
+.answer-key-score-calculator .modes{padding:.4rem;background:var(--paper);border-radius:10px}.answer-key-score-calculator .modes button{flex:1}.answer-key-score-calculator #quick,.answer-key-score-calculator #key,.answer-key-score-calculator #comparison{display:grid;gap:1rem}.answer-key-score-calculator .metric:first-child{border:2px solid var(--accent)}.answer-key-score-calculator table{min-width:420px}.answer-key-score-calculator td:nth-child(4){font-weight:700}.answer-key-score-calculator .result-Correct{color:var(--accent)}.answer-key-score-calculator #score-message:empty{display:none}
+
+@media screen{.answer-key-score-calculator main{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);align-items:start}.answer-key-score-calculator main>*{grid-column:1/-1}.answer-key-score-calculator .score-input{grid-column:1}.answer-key-score-calculator #score-results{grid-column:2;background:#082840;color:#fff;position:static;border-color:#082840}.answer-key-score-calculator #score-results h2,.answer-key-score-calculator #score-results h3,.answer-key-score-calculator #score-results label,.answer-key-score-calculator #score-results p{color:#fff}.answer-key-score-calculator #metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.answer-key-score-calculator #metrics .metric{background:#ffffff0c;border:1px solid #ffffff30;color:#fff}.answer-key-score-calculator #metrics .metric span{color:#d6e4e9}.answer-key-score-calculator #metrics .metric:first-child{grid-column:span 2;background:#ffffff18}.answer-key-score-calculator #metrics .metric:first-child strong{font:700 clamp(2rem,4vw,3.4rem)/1 Georgia,serif;color:#F7C844}.answer-key-score-calculator #metrics .metric:nth-child(2){align-content:center}.answer-key-score-calculator #score-bar{height:12px;display:flex;border-radius:5px;overflow:hidden;background:#e6e1d6}.answer-key-score-calculator #score-bar span{flex-basis:0}.answer-key-score-calculator #score-bar .good{background:#69b7a7}.answer-key-score-calculator #score-bar .wrong{background:#EB7957}.answer-key-score-calculator #score-bar .skip{background:#d4d5ca}.answer-key-score-calculator #score-bar .invalid{background:#F7C844}.answer-key-score-calculator #score-bar-label{font-size:.85rem;margin-top:.5rem}.answer-key-score-calculator #formula{background:#ffffff0d;border-color:#ffffff40}.answer-key-score-calculator #comparison{background:var(--panel);color:var(--text);border-radius:8px;padding:.75rem;min-width:0}.answer-key-score-calculator #comparison h3,.answer-key-score-calculator #comparison label,.answer-key-score-calculator #comparison p{color:var(--text)}.answer-key-score-calculator #question-map{display:flex;gap:.3rem;flex-wrap:wrap;max-height:14rem;overflow:auto}.answer-key-score-calculator #question-map button{min-width:44px}.answer-key-score-calculator #question-map .map-Correct{background:#dcebe4;color:#174c3f}.answer-key-score-calculator #question-map .map-Incorrect{background:#f9ded3;color:#8b3528}.answer-key-score-calculator #question-map .map-Invalid{background:#faebad;color:#6d4b0b}.answer-key-score-calculator main:has(#key:not([hidden])) .score-input,.answer-key-score-calculator main:has(#key:not([hidden])) #score-results{grid-column:1/-1;position:static}@media(max-width:950px){.answer-key-score-calculator main{grid-template-columns:1fr}.answer-key-score-calculator #score-results{grid-column:1;position:static}}@media(max-width:390px){.answer-key-score-calculator #metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}} @media print{.answer-key-score-calculator #question-map,.answer-key-score-calculator #score-visual{display:none!important}}
+
+@media screen{
+.answer-key-score-calculator main{grid-template-columns:minmax(0,1fr);align-items:start}
+.answer-key-score-calculator .score-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:1rem;align-items:start;min-width:0}
+.answer-key-score-calculator .score-workspace>.score-input,.answer-key-score-calculator .score-workspace>#score-results{grid-column:auto;grid-row:auto;position:static;min-width:0}
+.answer-key-score-calculator .score-workspace:has(#key:not([hidden])){grid-template-columns:minmax(0,1fr)}
+.answer-key-score-calculator #quick .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+.answer-key-score-calculator #metrics .metric:first-child{grid-column:1/-1}
+.answer-key-score-calculator #score-results .metric strong{font-size:clamp(1.05rem,1.8vw,1.35rem);overflow-wrap:anywhere}
+.answer-key-score-calculator #score-results #score-state{display:grid;gap:.55rem;padding:1rem;background:#ffffff0c;border:1px solid #ffffff30;border-radius:8px;min-width:0}
+.answer-key-score-calculator #score-state strong{font-size:1.15rem;color:#F7C844}
+.answer-key-score-calculator #score-error{border-left-color:#b75c3f;background:var(--paper);color:var(--text);margin:0}
+.answer-key-score-calculator #count-hint{font-size:.88rem;color:var(--muted)}
+.answer-key-score-calculator .answer-example{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;background:var(--paper);padding:.7rem;border:1px solid var(--line);border-radius:8px;font-size:.9rem}
+.answer-key-score-calculator .answer-example code{display:block;white-space:normal;overflow-wrap:anywhere;color:var(--text);margin-top:.25rem}
+.answer-key-score-calculator .answer-example p{grid-column:1/-1;font-size:.85rem;color:var(--muted)}
+.answer-key-score-calculator #key .format-help{padding:.1rem 0;border:0}
+.answer-key-score-calculator #key .format-help p{margin:.25rem 0}
+.answer-key-score-calculator #example{justify-self:start}
+@media(max-width:950px){.answer-key-score-calculator .score-workspace{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:350px){.answer-key-score-calculator #quick .fields{grid-template-columns:1fr}}
+}
+@media screen{
+.answer-key-score-calculator .score-input fieldset .fields{grid-template-columns:repeat(2,minmax(0,1fr));align-items:end}
+@media(min-width:1200px){.answer-key-score-calculator #metrics{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:350px){.answer-key-score-calculator .score-input fieldset .fields{grid-template-columns:minmax(0,1fr)}}
+}

@@ -1,140 +1,206 @@
 [
   {
-    "title": "How to Study Laxmikanth for UPSC with NotebookLM",
-    "description": "Turn your polity chapter notes into Prelims statement questions, Mains outlines and a revision log.",
-    "tags": "Chat Practice exam-prompts Fundamental Rights Articles, exceptions and institutional powers UPSC Prelims and Mains",
-    "path": "/exam-prompts/upsc-polity-laxmikanth/index.html"
+    "title": "About ExamPromptHub",
+    "description": "Learn what ExamPromptHub offers and how its study workflows are written.",
+    "tags": "examprompthub study resources",
+    "path": "/misc/about/index.html"
   },
   {
-    "title": "NEET Biology: NCERT Recall and MCQ Practice with NotebookLM",
-    "description": "Use one NCERT Biology chapter to practise definitions, diagrams, exceptions and closely related choices.",
-    "tags": "Quizzes Practice exam-prompts Cell: The Unit of Life Organelle functions and common confusions NEET Biology",
-    "path": "/exam-prompts/neet-biology-ncert-recall/index.html"
+    "title": "Editorial and Corrections Policy",
+    "description": "Read how ExamPromptHub writes, checks and corrects study workflows.",
+    "tags": "examprompthub study resources",
+    "path": "/misc/editorial-policy/index.html"
+  },
+  {
+    "title": "How We Test Study Workflows",
+    "description": "See what we check when we run a study prompt and review its output.",
+    "tags": "examprompthub study resources",
+    "path": "/misc/testing-methodology/index.html"
+  },
+  {
+    "title": "IELTS Reading Practice",
+    "description": "Practice three IELTS Reading question types with 48 original questions, paragraph evidence and personalized retries.",
+    "tags": "IELTS academic reading practice",
+    "path": "/practice/index.html"
+  },
+  {
+    "title": "IELTS Reading Matching Headings Practice",
+    "description": "Try 16 Matching Headings questions in two original IELTS Reading exercises. Check paragraph evidence and revisit uncertain answers.",
+    "tags": "IELTS academic reading practice",
+    "path": "/practice/matching-headings/index.html"
+  },
+  {
+    "title": "IELTS Reading Sentence Completion Practice",
+    "description": "Try 16 Sentence Completion questions in two original IELTS Reading exercises. Check paragraph evidence and revisit uncertain answers.",
+    "tags": "IELTS academic reading practice",
+    "path": "/practice/sentence-completion/index.html"
+  },
+  {
+    "title": "IELTS Reading True, False or Not Given Practice",
+    "description": "Try 16 True, False or Not Given questions in two original IELTS Reading exercises. Check paragraph evidence and revisit uncertain answers.",
+    "tags": "IELTS academic reading practice",
+    "path": "/practice/true-false-not-given/index.html"
+  },
+  {
+    "title": "Make a Longer NotebookLM Audio Overview",
+    "description": "Turn a chapter into a longer audio lesson with examples and recall questions.",
+    "tags": "audio",
+    "path": "/prompts/audio-video-prompts/45-minute-long-podcast-hack/index.html"
+  },
+  {
+    "title": "NotebookLM Documentary-Style Video Explainer Prompt",
+    "description": "Plan a short, documentary-style video from your notes with a clear story and verified facts.",
+    "tags": "audio",
+    "path": "/prompts/audio-video-prompts/cinematic-documentary-video/index.html"
+  },
+  {
+    "title": "Feynman Technique: Explain Difficult Topics with NotebookLM",
+    "description": "Understand a difficult concept in simple words, then explain it yourself to find gaps.",
+    "tags": "audio",
+    "path": "/prompts/audio-video-prompts/feynman-technique-explainer/index.html"
+  },
+  {
+    "title": "NotebookLM Viva Preparation with Audio and Chat",
+    "description": "Prepare for a project viva by practicing questions about your decisions, evidence and results.",
+    "tags": "audio",
+    "path": "/prompts/audio-video-prompts/strict-viva-interview-hosts/index.html"
+  },
+  {
+    "title": "IELTS Speaking Practice with Cue Cards and AI Feedback",
+    "description": "Practice all three IELTS Speaking parts and get feedback on your wording and organization.",
+    "tags": "exam",
+    "path": "/prompts/exam-prompts/ielts-speaking-practice/index.html"
+  },
+  {
+    "title": "AI System Design Interview Practice",
+    "description": "Practice a system design interview through realistic questions and trade-offs, one step at a time.",
+    "tags": "exam",
+    "path": "/prompts/exam-prompts/leetcode-system-design-prep/index.html"
+  },
+  {
+    "title": "NEET Biology NCERT Recall and MCQ Practice",
+    "description": "Test your NCERT Biology recall with short questions and NEET-style practice MCQs.",
+    "tags": "exam",
+    "path": "/prompts/exam-prompts/neet-biology-ncert-recall/index.html"
+  },
+  {
+    "title": "UPSC Polity Practice with Laxmikanth and NotebookLM",
+    "description": "Practice UPSC Polity with statement-based Prelims questions and short Mains answer outlines.",
+    "tags": "exam",
+    "path": "/prompts/exam-prompts/upsc-polity-laxmikanth/index.html"
   },
   {
     "title": "USMLE Study Vignette Practice from Your Notes",
-    "description": "Learn how to build a source-based study question, explain your reasoning and check it against official USMLE practice formats.",
-    "tags": "Chat Practice exam-prompts Foundational science mechanisms Mechanism and reasoning Step 1",
-    "path": "/exam-prompts/usmle-clinical-vignette/index.html"
-  },
-  {
-    "title": "System Design Interview Practice with AI",
-    "description": "Practise requirements, capacity assumptions, architecture trade-offs and failure handling in a mock interview.",
-    "tags": "Chat Practice exam-prompts URL shortener data model, caching and failure modes mid-level software engineer",
-    "path": "/exam-prompts/leetcode-system-design-prep/index.html"
-  },
-  {
-    "title": "IELTS Speaking Practice: Cue Cards and AI Feedback",
-    "description": "Rehearse all three speaking parts using a timer, clear follow-up questions and rubric-based self-review.",
-    "tags": "Chat Practice exam-prompts a memorable journey fluency, coherence and vocabulary IELTS Speaking candidate",
-    "path": "/exam-prompts/ielts-speaking-practice/index.html"
-  },
-  {
-    "title": "Bento Grid Dark Mode Slide Deck Prompt",
-    "description": "Create a structured, high-contrast slide deck using a modular card layout rather than text-heavy slides.",
-    "tags": "Slide Deck Plan slide-deck-prompts a student study dashboard dark navy background, bento cards and clear hierarchy university presentation audience",
-    "path": "/slide-deck-prompts/bento-grid-dark-mode-slides/index.html"
-  },
-  {
-    "title": "Consulting-Style Slide Deck: Evidence to Decision",
-    "description": "Build an executive-style deck with action titles, a clear recommendation and evidence for the decision.",
-    "tags": "Slide Deck Plan slide-deck-prompts improving student onboarding recommendation, evidence and implementation project decision-makers",
-    "path": "/slide-deck-prompts/mckinsey-consulting-deck/index.html"
-  },
-  {
-    "title": "Startup Pitch Deck Prompt for NotebookLM",
-    "description": "Turn an approved startup brief into a coherent pitch without making up traction, financials or market size.",
-    "tags": "Slide Deck Plan slide-deck-prompts a student revision app problem, solution and evidence of demand early-stage investor audience",
-    "path": "/slide-deck-prompts/startup-investor-pitch-deck/index.html"
-  },
-  {
-    "title": "Academic Lecture and Seminar Slide Deck Prompt",
-    "description": "Build lecture or seminar slides that teach one idea at a time, explain evidence and invite discussion.",
-    "tags": "Slide Deck Learn slide-deck-prompts photosynthesis learning objectives, examples and discussion first-year university students",
-    "path": "/slide-deck-prompts/academic-lecture-slides/index.html"
-  },
-  {
-    "title": "One-Page Formula Sheet for Exam Revision",
-    "description": "Make a compact reference sheet that includes definitions, conditions, units and a worked example, not just equations.",
-    "tags": "Infographic Revise infographic-prompts constant-acceleration motion formula conditions and SI units high-school physics students",
-    "path": "/infographic-prompts/one-page-exam-cheat-sheet/index.html"
+    "description": "Practice basic medical science reasoning using fictional USMLE-style study vignettes.",
+    "tags": "exam",
+    "path": "/prompts/exam-prompts/usmle-clinical-vignette/index.html"
   },
   {
     "title": "Six-Panel Manga-Style Study Explainer",
-    "description": "Plan a simple visual story to explain a sequence of concepts with short captions and original characters.",
-    "tags": "Infographic Learn infographic-prompts the water cycle six panels, chronological order and concise captions middle-school students",
-    "path": "/infographic-prompts/manga-comic-explainer/index.html"
+    "description": "Turn a difficult concept into an easy-to-follow comic storyboard.",
+    "tags": "visual",
+    "path": "/prompts/infographic-prompts/manga-comic-explainer/index.html"
+  },
+  {
+    "title": "One-Page Formula Sheet for Exam Revision",
+    "description": "Create a compact one-page revision sheet with formulas, key facts and worked examples.",
+    "tags": "visual",
+    "path": "/prompts/infographic-prompts/one-page-exam-cheat-sheet/index.html"
   },
   {
     "title": "Process Flowchart and Timeline Prompt",
-    "description": "Convert a process or historical sequence into a diagram with clear decisions, dependencies and evidence.",
-    "tags": "Infographic Learn infographic-prompts water treatment process process order, branches and labels introductory science students",
-    "path": "/infographic-prompts/process-flowchart-timeline/index.html"
+    "description": "Turn dated events into a timeline or a decision process into a flowchart.",
+    "tags": "visual",
+    "path": "/prompts/infographic-prompts/process-flowchart-timeline/index.html"
   },
   {
     "title": "Syllabus Mind Map and Revision Tree",
-    "description": "Break a syllabus into manageable topics, identify prerequisites and track what you have yet to revise.",
-    "tags": "Mind Map Plan infographic-prompts introductory biology syllabus topics, subtopics and prerequisites exam candidate",
-    "path": "/infographic-prompts/syllabus-mind-map-tree/index.html"
-  },
-  {
-    "title": "How to Make Longer NotebookLM Audio Overviews",
-    "description": "Get more useful audio coverage by organizing sources, setting a clear agenda and splitting long topics into episodes.",
-    "tags": "Audio Overview Learn audio-video-prompts the causes and consequences of a historical event detailed explanations and examples exam revision listener",
-    "path": "/audio-video-prompts/45-minute-long-podcast-hack/index.html"
-  },
-  {
-    "title": "Viva Preparation with NotebookLM Audio Overview and Chat",
-    "description": "Rehearse a project defense, learn likely follow-up questions and practise answering under pressure without memorizing a script.",
-    "tags": "Audio Overview Practice audio-video-prompts a paper bridge design project design choices, evidence and limitations undergraduate project viva",
-    "path": "/audio-video-prompts/strict-viva-interview-hosts/index.html"
-  },
-  {
-    "title": "NotebookLM Video Overview: Documentary-Style Explainer",
-    "description": "Turn a verified topic into a visual narrative, choosing the available Video Overview style and checking every scene.",
-    "tags": "Video Overview Learn audio-video-prompts the water cycle narrative sequence, labeled visuals and clear explanation secondary-school students",
-    "path": "/audio-video-prompts/cinematic-documentary-video/index.html"
-  },
-  {
-    "title": "Feynman Technique: Explain a Topic in Simple Words",
-    "description": "Use audio to hear a simple explanation, then test whether you can teach the idea yourself without notes.",
-    "tags": "Audio Overview Learn audio-video-prompts electric circuits plain language, analogies and limits beginner learner",
-    "path": "/audio-video-prompts/feynman-technique-explainer/index.html"
+    "description": "Break a syllabus into units and subtopics so you can see what to revise next.",
+    "tags": "visual",
+    "path": "/prompts/infographic-prompts/syllabus-mind-map-tree/index.html"
   },
   {
     "title": "Literature Review with NotebookLM: Compare Research Findings",
-    "description": "Build an evidence matrix before writing a review so that agreement, disagreement and limitations remain visible.",
-    "tags": "Chat Learn research-prompts study habits and academic performance methods, samples, findings and limitations student researcher",
-    "path": "/research-prompts/literature-review-consensus/index.html"
-  },
-  {
-    "title": "Compare Conflicting Sources with NotebookLM",
-    "description": "Investigate why two sources disagree by checking definitions, methods, context and strength of evidence.",
-    "tags": "Chat Learn research-prompts remote learning outcomes definitions, context and evidence quality student researcher",
-    "path": "/research-prompts/source-controversy-mapper/index.html"
+    "description": "Compare research papers in one evidence table before writing a literature review.",
+    "tags": "research",
+    "path": "/prompts/research-prompts/literature-review-consensus/index.html"
   },
   {
     "title": "Find Research Gaps and Audit Methodology with NotebookLM",
-    "description": "Identify specific unresolved questions and distinguish genuine gaps from topics missing in your source collection.",
-    "tags": "Chat Plan research-prompts student use of AI for revision sampling, measurement and unresolved questions early-stage researcher",
-    "path": "/research-prompts/research-gap-methodology-audit/index.html"
+    "description": "Find possible research questions by examining what existing papers have not answered.",
+    "tags": "research",
+    "path": "/prompts/research-prompts/research-gap-methodology-audit/index.html"
   },
   {
-    "title": "NotebookLM Flashcards: Make Better Active Recall Cards",
-    "description": "Create focused flashcards, remove vague questions and use retrieval practice to strengthen recall.",
-    "tags": "Flashcards Revise study-prompts cell biology one fact per card and confusing terms high-school learner",
-    "path": "/study-prompts/notebooklm-flashcards/index.html"
+    "title": "Compare Conflicting Sources with NotebookLM",
+    "description": "Understand why sources disagree by comparing their definitions, methods and evidence.",
+    "tags": "research",
+    "path": "/prompts/research-prompts/source-controversy-mapper/index.html"
   },
   {
-    "title": "NotebookLM Practice Quiz: Better MCQs from Your Notes",
-    "description": "Generate source-based practice questions with plausible distractors, check explanations and build an error log.",
-    "tags": "Quizzes Practice study-prompts photosynthesis conceptual questions and plausible distractors high-school learner",
-    "path": "/study-prompts/notebooklm-practice-quiz/index.html"
+    "title": "Academic Lecture and Seminar Slide Deck Prompt",
+    "description": "Prepare a clear academic presentation from a research paper or lecture notes.",
+    "tags": "slides",
+    "path": "/prompts/slide-deck-prompts/academic-lecture-slides/index.html"
+  },
+  {
+    "title": "Bento Grid Slide Deck Prompt for NotebookLM",
+    "description": "Design a clean slide deck with a dark theme and compact information cards.",
+    "tags": "slides",
+    "path": "/prompts/slide-deck-prompts/bento-grid-dark-mode-slides/index.html"
+  },
+  {
+    "title": "Consulting-Style Slide Deck: Evidence to Decision",
+    "description": "Build a decision-focused presentation with clear recommendations and supporting evidence.",
+    "tags": "slides",
+    "path": "/prompts/slide-deck-prompts/mckinsey-consulting-deck/index.html"
+  },
+  {
+    "title": "Startup Pitch Deck Prompt for NotebookLM",
+    "description": "Organize a student startup pitch around the customer problem, solution and evidence.",
+    "tags": "slides",
+    "path": "/prompts/slide-deck-prompts/startup-investor-pitch-deck/index.html"
+  },
+  {
+    "title": "NotebookLM Flashcards: Active Recall from Your Notes",
+    "description": "Turn your notes into short flashcards and practice recalling answers without looking.",
+    "tags": "study",
+    "path": "/prompts/study-prompts/notebooklm-flashcards/index.html"
+  },
+  {
+    "title": "NotebookLM Practice Quiz: MCQs from Your Notes",
+    "description": "Test your understanding with a short mixed quiz, explanations and targeted retries.",
+    "tags": "study",
+    "path": "/prompts/study-prompts/notebooklm-practice-quiz/index.html"
   },
   {
     "title": "Create a NotebookLM Study Guide from Your Notes",
-    "description": "Turn a chapter into an organized guide with explanations, key distinctions, practice questions and a revision checklist.",
-    "tags": "Reports / Chat Learn study-prompts introductory genetics key terms, worked examples and misconceptions high-school learner",
-    "path": "/study-prompts/notebooklm-study-guide/index.html"
+    "description": "Create a short study guide with the most important ideas, examples and self-test questions.",
+    "tags": "study",
+    "path": "/prompts/study-prompts/notebooklm-study-guide/index.html"
+  },
+  {
+    "title": "Free Exam Preparation Tools",
+    "description": "Plan, practise and review with free, browser-based study tools for any exam.",
+    "tags": "study tools exam OMR syllabus answer key",
+    "path": "/tools/index.html"
+  },
+  {
+    "title": "Answer Key & Negative Marking Calculator",
+    "description": "Compare MCQ answers or calculate raw marks using your own marking scheme, including fractional penalties.",
+    "tags": "study tools exam OMR syllabus answer key",
+    "path": "/tools/answer-key-score-calculator/index.html"
+  },
+  {
+    "title": "OMR Sheet Generator",
+    "description": "Create a printable bubble answer sheet for 10–200 questions, with A4 or US Letter paper and customizable fields.",
+    "tags": "study tools exam OMR syllabus answer key",
+    "path": "/tools/omr-sheet-generator/index.html"
+  },
+  {
+    "title": "Syllabus & Revision Tracker",
+    "description": "Organize your own syllabus, track completed and revised topics, and back up your exam plans.",
+    "tags": "study tools exam OMR syllabus answer key",
+    "path": "/tools/syllabus-tracker/index.html"
   }
 ]

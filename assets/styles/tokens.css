@@ -1,0 +1,8 @@
+/* Candidate Modern Academic Studio tokens, not approved final design. */
+:root{color-scheme:light;--navy:#17324d;--ivory:#f8f4ec;--ink:#24313f;--teal:#4fa7a0;--coral:#e9815f;--gold:#e8c15a;--sage:#dde9e2;--powder:#e7eff8;--white:#fff;--surface:var(--ivory);--text:var(--ink);--link:var(--navy);--focus:#17324d;--font-body:system-ui,sans-serif;--font-display:Georgia,serif;--space-1:.25rem;--space-2:.5rem;--space-3:1rem;--space-4:1.5rem;--space-5:2rem;--radius:.5rem;}
+[data-theme=dark]{color-scheme:dark;--surface:#172536;--text:#f8f4ec;--link:#9edbd5;--focus:#e8c15a;}
+body{margin:0;background:var(--surface);color:var(--text);font:1rem/1.6 var(--font-body);}
+header,main,footer{max-width:70rem;margin:auto;padding:var(--space-3);}
+a{color:var(--link);}:focus-visible{outline:3px solid var(--focus);outline-offset:3px;}
+.skip-link{position:absolute;left:1rem;top:0;transform:translateY(-150%);background:var(--surface);padding:.5rem;}.skip-link:focus{transform:none;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
