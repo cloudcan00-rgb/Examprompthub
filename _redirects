@@ -77,3 +77,26 @@
 /testing-methodology/ /misc/testing-methodology/ 301
 /testing-methodology /misc/testing-methodology/ 301
 /testing-methodology/index.html /misc/testing-methodology/ 301
+
+# Legacy category landing pages (verified in repository)
+/audio-video-prompts/ /prompts/audio-video-prompts/ 301
+/audio-video-prompts /prompts/audio-video-prompts/ 301
+/audio-video-prompts/index.html /prompts/audio-video-prompts/ 301
+/exam-prompts/ /prompts/exam-prompts/ 301
+/exam-prompts /prompts/exam-prompts/ 301
+/exam-prompts/index.html /prompts/exam-prompts/ 301
+/infographic-prompts/ /prompts/infographic-prompts/ 301
+/infographic-prompts /prompts/infographic-prompts/ 301
+/infographic-prompts/index.html /prompts/infographic-prompts/ 301
+/research-prompts/ /prompts/research-prompts/ 301
+/research-prompts /prompts/research-prompts/ 301
+/research-prompts/index.html /prompts/research-prompts/ 301
+/slide-deck-prompts/ /prompts/slide-deck-prompts/ 301
+/slide-deck-prompts /prompts/slide-deck-prompts/ 301
+/slide-deck-prompts/index.html /prompts/slide-deck-prompts/ 301
+/study-prompts/ /prompts/study-prompts/ 301
+/study-prompts /prompts/study-prompts/ 301
+/study-prompts/index.html /prompts/study-prompts/ 301
+
+# The legacy 10k-earnings-report-audit page has no matching replacement.
+# Intentionally leave it to the site's normal 404 handling.
